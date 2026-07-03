@@ -531,6 +531,27 @@ Handling over 1,000 vascular cases per year across his career, with extensive me
     location: 'Georgia',
     categories: ['vascular-surgery'],
   },
+  {
+    id: '32',
+    slug: 'vyas-viswanathan',
+    name: 'Vyas Viswanathan, MD',
+    role: 'Neurologist / Neurointensivist / Epileptologist',
+    title: 'Ancillary Physician Partner',
+    photo: '/team_viswanathan.png',
+    bio: `Dr. Vyas Viswanathan is a triple board-certified neurologist, certified by the American Board of Psychiatry and Neurology in Neurology (2020), Neurocritical Care (2022), and Epilepsy (2024). He completed his neurology residency at the University of Florida, a Neurocritical Care fellowship at Duke University, and an Epilepsy fellowship at the University of North Carolina at Chapel Hill.
+
+He currently practices as a Neurocritical Care Physician in the 10-bed Neurocritical Care Unit at UNC REX Hospital, where he manages acute neurological emergencies and performs neurology consults in the Cardiac and Medical ICUs. He also serves as Adjunct Assistant Professor in Neurology at UNC Chapel Hill, reading and reporting routine and continuous long-term EEG studies, and works part-time as a tele-neurologist with Access Telecare. He holds active medical licenses in North Carolina, Indiana, West Virginia, Kentucky, Delaware, and Ohio.
+
+His research and clinical focus spans acute symptomatic seizures and status epilepticus, EEG as a prognostic biomarker in acute brain injury, and acute ischemic stroke management, with peer-reviewed publications and conference presentations in each area. He serves on the Business Management Committee of the American Clinical Neurophysiology Society.`,
+    credentials: [
+      'ABPN Triple Board Certified — Neurology, Neurocritical Care, Epilepsy',
+      'Duke University Neurocritical Care Fellowship',
+      'UNC Chapel Hill Epilepsy Fellowship',
+      'UNC REX Hospital Neurointensivist',
+    ],
+    location: 'North Carolina',
+    categories: ['neurocritical-care', 'epilepsy', 'neurology'],
+  },
 ];
 
 export function getPhysicianBySlug(slug: string): Physician | undefined {
