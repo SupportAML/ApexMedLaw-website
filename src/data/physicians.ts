@@ -613,6 +613,27 @@ Dr. Saha earned her MD from Brown University Medical School and completed her in
     location: 'Washington, DC',
     categories: ['internal-medicine'],
   },
+  {
+    id: '37',
+    slug: 'robert-cai',
+    name: 'Robert Cai, MD',
+    role: 'Neurologist / Epilepsy Specialist',
+    title: 'Ancillary Physician Partner',
+    photo: '/team_cai.jpg',
+    bio: `Dr. Robert Cai is a board-certified neurologist with fellowship training in epilepsy from the University of Maryland Medical Center. He currently provides neurology and epilepsy patient care at the Reno VA Medical Center, with additional clinical roles in remote EEG interpretation at Renown Health and telehealth neurology consultations with MS Medical Group. He also serves as Fractional Medical Director at LUX Infusion in Henderson, NV, and as Community Faculty at the University of Nevada, Reno School of Medicine.
+
+Dr. Cai completed his neurology residency at MedStar Georgetown University Hospital and earned his MD from Western Michigan University Homer Stryker School of Medicine. He is board certified in Neurology by the American Board of Psychiatry and Neurology (ABPN), with board eligibility in Epilepsy, and holds unrestricted medical licenses in Nevada and California.
+
+As a medicolegal expert and EEG consultant through Cai Neurology and Epilepsy, LLC, Dr. Cai provides independent medical examinations, medical record review, and expert reports for civil litigation, with particular expertise in EEG interpretation and epilepsy-related cases.`,
+    credentials: [
+      'ABPN Board Certified — Neurology',
+      'University of Maryland Medical Center — Epilepsy Fellowship',
+      'MedStar Georgetown University Hospital — Neurology Residency',
+      'Licensed in Nevada and California',
+    ],
+    location: 'Nevada',
+    categories: ['neurology', 'epilepsy'],
+  },
 ];
 
 export function getPhysicianBySlug(slug: string): Physician | undefined {
