@@ -25,7 +25,6 @@ import {
   Cable,
   Droplet,
 } from 'lucide-react';
-import { Button } from '@/components/ui/button';
 
 const divisionMeta: Record<string, { icon: typeof Stethoscope; accent: string }> = {
   'anesthesiology': { icon: Activity, accent: '#D97706' },
@@ -55,7 +54,7 @@ export function DivisionsSection() {
   return (
     <section id="divisions" className="relative w-full py-16 lg:py-24 px-6 lg:px-12 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-8 lg:mb-10">
           <span className="text-sm font-semibold text-electric uppercase tracking-widest">
             Specialties Covered
           </span>
@@ -67,7 +66,7 @@ export function DivisionsSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 lg:gap-3">
           {divisions.map((division) => {
             const meta = divisionMeta[division.slug] || { icon: Stethoscope, accent: '#2563EB' };
             const Icon = meta.icon;
@@ -75,54 +74,31 @@ export function DivisionsSection() {
               <Link
                 key={division.slug}
                 to={`/divisions/${division.slug}`}
-                className="group relative"
+                title={division.tagline}
+                className="group flex items-center gap-2 lg:gap-3 bg-clinical border border-slate-200 rounded-xl px-3 py-2.5 lg:px-4 lg:py-3 hover:border-slate-300 hover:shadow-md transition-all"
+                style={{ borderLeft: `3px solid ${meta.accent}` }}
               >
-                <div className="relative bg-clinical border border-slate-200 rounded-2xl p-7 lg:p-8 hover:border-slate-300 transition-all duration-300 hover:shadow-lg h-full flex flex-col overflow-hidden">
-                  <div
-                    className="absolute top-0 left-0 w-full h-1 rounded-t-2xl"
-                    style={{ backgroundColor: meta.accent }}
-                  />
-
-                  <div className="flex items-start justify-between mb-4">
-                    <h3 className="text-xl lg:text-2xl font-bold text-navy mb-1">
-                      {division.name}
-                    </h3>
-                    <div
-                      className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center"
-                      style={{ backgroundColor: `${meta.accent}15` }}
-                    >
-                      <Icon className="h-5 w-5" style={{ color: meta.accent }} />
-                    </div>
-                  </div>
-
-                  <p className="text-slate-600 leading-relaxed mb-5 line-clamp-3 flex-grow text-sm">
-                    {division.tagline}
-                  </p>
-
-                  <div className="flex items-center gap-2 font-semibold group-hover:gap-4 transition-all duration-300" style={{ color: meta.accent }}>
-                    <span>View Experts</span>
-                    <ArrowRight size={16} />
-                  </div>
-                </div>
+                <Icon className="hidden sm:block h-4 w-4 shrink-0" style={{ color: meta.accent }} />
+                <span className="flex-1 min-w-0 text-sm lg:text-base font-semibold text-navy leading-tight">
+                  {division.name}
+                </span>
+                <ArrowRight size={14} className="shrink-0 text-slate-400 group-hover:text-navy transition-colors" />
               </Link>
             );
           })}
         </div>
 
-        <div className="mt-12 p-6 lg:p-8 bg-clinical border border-slate-200 rounded-2xl text-center">
-          <h3 className="text-xl font-bold text-navy mb-3">
-            Need a Different Specialty?
-          </h3>
-          <p className="text-slate-600 mb-5 max-w-2xl mx-auto text-sm">
-            ApexMedLaw continues to expand our specialist network. Contact us to discuss your case and learn about available experts in your required specialty.
-          </p>
-          <Button
+        <p className="mt-6 text-sm text-slate-600 text-center">
+          Need a different specialty?{' '}
+          <button
+            type="button"
             onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
-            className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-3 rounded-full transition-all hover:-translate-y-0.5"
+            className="font-semibold text-electric hover:underline"
           >
-            Contact Our Team
-          </Button>
-        </div>
+            Contact our team
+          </button>{' '}
+          and we will find the right expert.
+        </p>
       </div>
     </section>
   );

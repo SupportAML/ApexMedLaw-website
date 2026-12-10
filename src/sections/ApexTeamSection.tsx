@@ -80,11 +80,11 @@ export function ApexTeamSection() {
         </div>
 
         {/* Horizontal leader cards — photo beside bio */}
-        <div className="space-y-8 mb-12">
+        <div className="space-y-6 lg:space-y-8 mb-10 lg:mb-12">
           {leaders.map((leader, index) => (
             <div key={index} className="flex flex-col md:flex-row gap-6 lg:gap-8 bg-clinical rounded-2xl border border-slate-200 p-5 lg:p-6">
               {/* Photo — constrained to ~320px */}
-              <div className="flex-shrink-0 md:w-[280px] lg:w-[320px]">
+              <div className="flex-shrink-0 w-32 sm:w-40 md:w-[280px] lg:w-[320px]">
                 <div className="relative overflow-hidden rounded-xl">
                   <div className="aspect-[4/5]">
                     <img loading="lazy" decoding="async"
@@ -145,33 +145,32 @@ export function ApexTeamSection() {
           </p>
         </div>
 
-        {/* Trait badges — visually connected */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Trait badges: compact */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-3">
           {traits.map((trait, index) => {
             const Icon = trait.icon;
             return (
-              <div key={index} className="flex flex-col items-start gap-3 p-5 bg-clinical rounded-xl border border-slate-200">
-                <div className="flex items-center justify-center h-10 w-10 rounded-lg bg-teal/10">
-                  <Icon className="h-5 w-5 text-teal" />
+              <div
+                key={index}
+                title={trait.description}
+                className="flex items-center gap-2 lg:gap-3 px-3 py-2.5 lg:p-4 bg-clinical rounded-xl border border-slate-200"
+              >
+                <div className="flex items-center justify-center h-8 w-8 shrink-0 rounded-lg bg-teal/10">
+                  <Icon className="h-4 w-4 text-teal" />
                 </div>
-                <h4 className="font-semibold text-navy text-sm">{trait.title}</h4>
-                <p className="text-slate-600 text-sm leading-relaxed">
-                  {trait.description}
-                </p>
-                {trait.link && (
-                  <a
-                    href={trait.link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-xs text-teal underline hover:text-electric transition-colors"
-                  >
-                    {trait.link.label}
-                  </a>
-                )}
+                <h4 className="font-semibold text-navy text-sm leading-tight">{trait.title}</h4>
               </div>
             );
           })}
         </div>
+        <a
+          href="https://code-medical-ethics.ama-assn.org/ethics-opinions/medical-testimony"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block mt-4 text-xs text-teal underline hover:text-electric transition-colors"
+        >
+          Every expert follows the AMA Code of Medical Ethics on medical testimony
+        </a>
       </div>
     </section>
   );

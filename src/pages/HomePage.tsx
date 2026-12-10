@@ -10,6 +10,7 @@ import { ApexHeroSection } from '@/sections/ApexHeroSection';
 import { ApexTeamSection } from '@/sections/ApexTeamSection';
 import { DivisionsSection } from '@/sections/DivisionsSection';
 import { ApexServicesSection } from '@/sections/ApexServicesSection';
+import { DashLawPromo } from '@/components/DashLawPromo';
 
 // Lazy-load below-fold sections
 const ByTheNumbersSection = lazy(() => import('@/sections/ByTheNumbersSection').then(m => ({ default: m.ByTheNumbersSection })));
@@ -43,6 +44,7 @@ export function HomePage() {
     <Navigation />
     <main className="relative">
       <ApexHeroSection />
+      <DashLawPromo variant="feature" source="apexmedlaw" placement="home_feature" className="z-20" />
       <ApexTeamSection />
       <DivisionsSection />
       <ApexServicesSection />
