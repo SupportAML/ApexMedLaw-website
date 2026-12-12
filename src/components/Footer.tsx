@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Linkedin, Twitter, Phone, Mail } from 'lucide-react';
+import { Phone, Mail } from 'lucide-react';
 import { SPECIALTIES } from '@/data/physicians';
 
 const divisions = SPECIALTIES.map((s) => ({ name: s.name, slug: s.slug }));
@@ -90,41 +90,23 @@ export function Footer() {
             <h4 className="font-display font-semibold text-sm uppercase tracking-widest text-white/40 mb-4">
               Legal
             </h4>
-            <ul className="space-y-2.5 mb-6">
+            <ul className="space-y-2.5">
               <li>
-                <a href="#" className="text-white/70 hover:text-white text-sm transition-colors">
+                <Link to="/terms" className="text-white/70 hover:text-white text-sm transition-colors">
                   Terms of Service
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white/70 hover:text-white text-sm transition-colors">
+                <Link to="/privacy" className="text-white/70 hover:text-white text-sm transition-colors">
                   Privacy Policy
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white/70 hover:text-white text-sm transition-colors">
-                  HIPAA Compliance
-                </a>
+                <Link to="/privacy#medical-records" className="text-white/70 hover:text-white text-sm transition-colors">
+                  Medical Records &amp; HIPAA
+                </Link>
               </li>
             </ul>
-            <div className="flex items-center gap-3">
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-electric transition-colors"
-              >
-                <Linkedin size={16} className="text-white" />
-              </a>
-              <a
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center hover:bg-electric transition-colors"
-              >
-                <Twitter size={16} className="text-white" />
-              </a>
-            </div>
           </div>
         </div>
       </div>

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { trackLead } from '@/lib/analytics';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -84,6 +85,7 @@ export function ContactSection() {
         }),
       });
       if (!res.ok) throw new Error('Submission failed');
+      trackLead('home_contact');
       setSubmitted(true);
       setFormData({
         name: '', lawFirm: '', email: '', phone: '',

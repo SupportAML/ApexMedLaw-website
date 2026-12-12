@@ -30,6 +30,8 @@ const entries: Entry[] = [
   { loc: `${BASE}/experts`, lastmod: TODAY, changefreq: 'weekly',  priority: '0.9' },
   { loc: `${BASE}/blog`,    lastmod: TODAY, changefreq: 'daily',   priority: '0.9' },
   { loc: `${BASE}/trial-lawyers`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
+  { loc: `${BASE}/privacy`, lastmod: TODAY, changefreq: 'yearly', priority: '0.2' },
+  { loc: `${BASE}/terms`,   lastmod: TODAY, changefreq: 'yearly', priority: '0.2' },
 ];
 
 for (const d of divisions as Array<{ slug: string }>) {

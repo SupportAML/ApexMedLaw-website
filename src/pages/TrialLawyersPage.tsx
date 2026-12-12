@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { trackLead } from '@/lib/analytics';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -155,6 +156,7 @@ export function TrialLawyersPage() {
         }),
       });
       if (!res.ok) throw new Error('Submission failed');
+      trackLead('trial_lawyers');
       setSubmitted(true);
       setFormData({
         name: '', lawFirm: '', email: '', phone: '',
