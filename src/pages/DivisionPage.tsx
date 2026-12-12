@@ -4,7 +4,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Navigation } from '@/components/Navigation';
 import { Button } from '@/components/ui/button';
-import { CaseReviewCTA } from '@/components/CaseReviewCTA';
+import { DivisionCaseForm } from '@/components/DivisionCaseForm';
 import { ArrowRight, ExternalLink, Award, FileText, HelpCircle, Scale, ClipboardCheck, Calendar } from 'lucide-react';
 import { getDivisionBySlug } from '@/data/divisions';
 import { getPhysiciansBySpecialty } from '@/data/physicians';
@@ -40,7 +40,7 @@ export function DivisionPage() {
   }
 
   const scrollToContact = () => {
-    navigate('/#contact');
+    document.getElementById('send-a-case')?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
@@ -432,11 +432,22 @@ export function DivisionPage() {
             </div>
           </div>
         </section>
-
-        {/* CTA Section */}
-        <CaseReviewCTA
-          subtext={`Contact our team to review your case and connect with the right ${division.name} expert witness. We run a conflict check and typically provide a CV and fee schedule within one business day.`}
-        />
+        {/* Send a case: on-page intake form */}
+        <section id="send-a-case" className="relative w-full py-16 lg:py-20 px-6 lg:px-12 bg-navy scroll-mt-20">
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-8 text-white space-y-3">
+              <h2 className="text-display-lg font-bold">Send a {division.name} Case</h2>
+              <p className="text-lg text-slate-300">
+                Tell us about the case. We run a conflict check and reply within one business day with
+                expert availability, a CV and our fee schedule. Prefer the phone? Call{' '}
+                <a href="tel:9193077949" className="underline">(919) 307-7949</a>.
+              </p>
+            </div>
+            <div className="bg-white rounded-3xl shadow-2xl p-6 lg:p-10">
+              <DivisionCaseForm specialty={division.name} slug={division.slug} />
+            </div>
+          </div>
+        </section>
 
         {/* Breadcrumb Navigation */}
         <section className="py-8 px-6 lg:px-12 bg-white border-t border-slate-200">
