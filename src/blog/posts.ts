@@ -8836,6 +8836,82 @@ Contact ApexMedLaw to discuss expert witness engagement practices for your case.
       },
     ],
   },
+  {
+    slug: 'idiopathic-intracranial-hypertension-misdiagnosis-expert-witness',
+    title: 'Pseudotumor Cerebri Misdiagnosis: Neurology Expert Witness Guide',
+    metaDescription: 'A guide for attorneys on idiopathic intracranial hypertension (pseudotumor cerebri) misdiagnosis cases, vision-loss causation, and selecting a neurology expert witness.',
+    date: '2026-12-14',
+    author: 'AML Editorial',
+    keywords: [
+      'idiopathic intracranial hypertension expert witness',
+      'pseudotumor cerebri misdiagnosis',
+      'papilledema malpractice',
+      'vision loss malpractice litigation',
+      'neurology expert witness',
+      'lumbar puncture opening pressure',
+    ],
+    content: `Idiopathic intracranial hypertension (IIH), long known as pseudotumor cerebri, produces a deceptively familiar presenting symptom — headache — that routinely delays the recognition of a disease capable of causing permanent, irreversible vision loss. Because the condition disproportionately affects young women with obesity, and because its hallmark sign requires a dilated fundoscopic exam that is easy to skip in a rushed visit, IIH malpractice cases turn as much on what was never looked for as on what was found.
+
+## Why IIH Gets Missed
+
+**Headache is the presenting complaint in nearly every case, and headache is the most commonly dismissed symptom in primary care and emergency medicine.** A patient reporting daily headache, worse when lying down, sometimes with transient visual graying or double vision, is often treated empirically for migraine or tension headache without a fundoscopic exam ever being performed or documented.
+
+**Papilledema is only found if someone looks for it.** Optic disc swelling from elevated intracranial pressure is the objective sign that should trigger urgent neurology or ophthalmology referral, neuroimaging, and lumbar puncture. A chart that never mentions a dilated fundus exam, or documents one without describing disc margins specifically, is a chart where the standard of care question will center on whether that exam ever happened.
+
+**Neuroimaging must rule out a structural cause before the diagnosis is accepted.** IIH is a diagnosis of exclusion — MRI or MRV is required to rule out venous sinus thrombosis, a mass lesion, or hydrocephalus before elevated opening pressure on lumbar puncture is attributed to "idiopathic" disease. A case where imaging was skipped, delayed, or read as "normal" without specific attention to the venous sinuses raises its own distinct standard of care question.
+
+**Opening pressure measurement technique matters as much as the number itself.** A lumbar puncture performed with the patient tensed, with legs flexed, or without proper manometry can produce a falsely elevated or falsely reassuring reading. Litigation frequently turns on whether the documented opening pressure was obtained under conditions that make the number clinically reliable.
+
+## The Causation Question: When Did Vision Loss Become Irreversible
+
+**Vision loss from IIH progresses through a recognizable sequence, and the timing of intervention relative to that sequence is almost always the central causation dispute.** Early papilledema with preserved visual fields and normal acuity is a different case, medically and legally, than papilledema with an enlarging blind spot, than papilledema with frank visual field constriction, than papilledema with optic atrophy and permanent acuity loss. An expert must be able to place the patient's documented exam findings at each visit onto this continuum and explain, with reference to the medical literature, how much of the eventual vision loss was already present versus preventable at the point treatment should have started.
+
+**Treatment delay is rarely a single missed visit — it is usually a chain of visits where the same symptom was treated the same way.** A plaintiff's causation theory typically requires showing not just that an earlier visit should have prompted a dilated exam and imaging, but that earlier intervention — acetazolamide, weight-loss counseling and referral, or in more advanced cases, optic nerve sheath fenestration or a CSF shunt — would more likely than not have preserved vision that was ultimately lost. Reconstructing that counterfactual persuasively requires an expert fluent in both the neurology of elevated intracranial pressure and the natural history data on treatment response at each disease stage.
+
+**Visual field testing, not just acuity, is the outcome measure that drives damages in these cases.** A patient can retain 20/20 visual acuity while losing significant peripheral field, and juries often underestimate the functional impact of field loss until it is explained. An expert who can translate serial visual field studies into a concrete account of what the patient can no longer safely do — drive, navigate stairs, work in certain occupations — makes the medicine legible as damages.
+
+## What to Look for in an IIH Expert Witness
+
+**Active or recent clinical experience managing IIH patients longitudinally**, not just familiarity with the diagnosis in the abstract. The standard of care questions in these cases live in the follow-up interval, medication titration, and threshold for escalating to surgical intervention — decisions made over months, not at a single visit.
+
+**Comfort explaining lumbar puncture technique and opening pressure interpretation in plain terms.** Because the diagnostic lumbar puncture is so often a point of dispute, an expert who can walk a jury through why positioning and technique affect the reliability of a single number is unusually valuable.
+
+**Familiarity with neuro-ophthalmology's visual field literature**, since damages in these cases are measured in optic nerve function rather than in the headache that brought the patient to care in the first place.
+
+## How ApexMedLaw Supports IIH and Vision-Loss Litigation
+
+Our neurology experts maintain active clinical practices managing intracranial pressure disorders, with direct experience in the diagnostic workup, medical management, and surgical escalation pathways that define the standard of care in these cases. They are equally comfortable providing rigorous causation analysis tied to serial visual field data and communicating that analysis in terms a jury can follow.
+
+We provide rapid case review, detailed written causation opinions keyed to each documented visit, and deposition- and trial-ready testimony for plaintiff or defense.
+
+Contact ApexMedLaw to discuss expert witness support for a pseudotumor cerebri or vision-loss malpractice case.
+
+---
+
+*This post is for informational purposes and does not constitute legal advice. Medical-legal standards vary by jurisdiction.*`,
+    faqs: [
+      {
+        question: 'Why is idiopathic intracranial hypertension (pseudotumor cerebri) frequently misdiagnosed?',
+        answer: 'Its presenting symptom is headache, which is often treated empirically as migraine or tension headache without a dilated fundoscopic exam. Papilledema, the objective sign that should trigger urgent referral, imaging, and lumbar puncture, is only found if it is specifically looked for.',
+      },
+      {
+        question: 'What role does lumbar puncture play in IIH malpractice litigation?',
+        answer: 'Opening pressure measurement technique significantly affects reliability. A puncture performed with improper positioning can produce a falsely elevated or falsely reassuring reading, and cases frequently turn on whether the documented pressure was obtained under clinically reliable conditions.',
+      },
+      {
+        question: 'How is causation established in IIH vision-loss cases?',
+        answer: 'An expert must place the patient\\'s documented exam findings at each visit onto the known progression from early papilledema to visual field constriction to optic atrophy, and explain whether earlier intervention would more likely than not have preserved vision that was ultimately lost.',
+      },
+      {
+        question: 'Why does visual field testing matter more than visual acuity in these cases?',
+        answer: 'A patient can retain normal visual acuity while losing significant peripheral field. Juries often underestimate the functional impact of field loss, so an expert who translates serial visual field studies into concrete functional limitations is critical to establishing damages.',
+      },
+      {
+        question: 'What should attorneys look for in an IIH expert witness?',
+        answer: 'Active or recent clinical experience managing IIH patients longitudinally, comfort explaining lumbar puncture technique and opening pressure interpretation, and familiarity with the neuro-ophthalmology visual field literature that underlies damages in these cases.',
+      },
+    ],
+  },
 ];
 
 /**
