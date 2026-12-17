@@ -9064,6 +9064,85 @@ Contact ApexMedLaw to discuss expert witness support for a malignant hyperthermi
       },
     ],
   },
+  {
+    slug: 'compelling-non-party-expert-testimony-subpoena-rule-45',
+    title: 'Compelling a Non-Party Expert\'s Testimony: What Rule 45 Does and Does Not Reach',
+    metaDescription: 'A guide for attorneys on subpoenaing a non-retained treating physician or outside expert under Rule 45, the fee and scope limits courts enforce, and how to prepare that testimony for trial.',
+    date: '2026-12-17',
+    author: 'AML Editorial',
+    keywords: [
+      'subpoena expert witness testimony',
+      'Rule 45 non-party expert',
+      'compelling treating physician testimony',
+      'non-retained expert subpoena',
+      'expert witness fee subpoena dispute',
+      'motion to quash expert subpoena',
+    ],
+    content: `Most expert testimony in a medical malpractice case comes from a physician the attorney retained, prepared, and paid for the purpose of litigation. But a case often also needs testimony from a physician who was never retained by either side — a treating physician who holds opinions about causation that happen to help one party, or an outside specialist whose name surfaces in the records but who has no relationship with the attorney seeking to call them. Reaching that physician's testimony runs through subpoena power, not retention, and attorneys who treat the two paths as interchangeable discover the difference only after a motion to quash is already on the judge's desk.
+
+## The Line Between a Retained Expert and a Compelled One
+
+**A retained expert testifies because the attorney built the relationship; a non-party expert testifies, if at all, because a court orders it.** Federal Rule of Civil Procedure 45 and its state analogs allow a party to subpoena any person — including a physician with no connection to either side's litigation strategy — to testify or produce documents. But Rule 45 was built around fact witnesses, and courts have spent decades working out how far it stretches when the person being compelled is being asked not just what they saw, but what they think.
+
+**A treating physician occupies a middle category that trips up attorneys on both sides.** A treating physician can be compelled to testify about what they observed and did during the course of care — that is fact testimony, squarely within Rule 45's reach, no different from any other percipient witness. The same physician cannot, over objection, be compelled to form and deliver a new expert opinion they were never asked to develop during treatment. Where the line falls between "what did you conclude as the treating physician" and "give us your expert opinion now, for litigation" is the single most litigated issue in this area, and it depends heavily on whether the opinion in question is one the physician actually reached and documented during care, versus one the subpoenaing party wants them to construct for trial.
+
+## The Protections Rule 45 Builds In for Experts Specifically
+
+**Rule 45(d)(3)(B) lets a court quash or modify a subpoena that would require an unretained expert to disclose an opinion not already offered.** This is the specific carve-out that distinguishes expert-adjacent subpoenas from ordinary fact-witness subpoenas: a court may protect a non-party who has not already formed and disclosed an expert opinion related to the dispute from being forced into that role involuntarily. The protection is discretionary, not absolute — a court can still compel the testimony if the party seeking it shows a substantial need that cannot otherwise be met and ensures the non-party is reasonably compensated — but the default favors the unretained physician, not the subpoenaing attorney.
+
+**A subpoena duces tecum for records is a different, more straightforward fight.** Compelling a non-party physician's chart and billing records generally does not face the same opinion-disclosure resistance that compelling live testimony does, though HIPAA's procedural requirements for a qualified protective order or patient authorization still apply and are frequently the actual point of friction, not the subpoena power itself.
+
+## Fees — the Dispute That Derails More Subpoenas Than the Scope Fight Does
+
+**An unretained physician asked to give opinion testimony is generally entitled to a reasonable fee, and the amount is rarely settled before the dispute reaches the court.** Unlike a treating physician's fact testimony about care rendered, where courts typically expect only the modest witness fee set by statute, testimony that crosses into opinion territory is treated differently — the physician did not volunteer for this role, is losing clinical time to provide it, and courts recognize that compelling the testimony without reasonable compensation is itself a form of undue burden under Rule 45(d)(1).
+
+**Attorneys who wait until the physician's office calls to negotiate a fee are negotiating from the weaker position.** The better practice is to propose a specific, defensible hourly rate in the subpoena cover letter itself, anchored to what the physician's specialty and locality typically command for litigation testimony, rather than leaving the number open and inviting a dispute that can delay or derail the deposition date entirely.
+
+## Preparing Compelled Testimony Is a Different Exercise Than Preparing a Retained Expert
+
+**A compelled physician has not spent weeks building a relationship with the attorney calling them, and the preparation process has to account for that.** There is no retention agreement establishing rapport, no series of calls walking through the theory of the case, and often genuine reluctance about being pulled into litigation at all. Attorneys calling a compelled expert should expect to spend more, not less, preparation time establishing the scope of what the physician is actually willing to testify to, and should assume the physician's working relationship with the opposing party's client — a hospital employer, a referring colleague — may create reluctance that a retained expert simply does not have.
+
+**The physician's own self-interest in avoiding an extended role shapes what can realistically be asked of them.** A compelled, unretained physician generally wants the narrowest possible involvement — answer the questions, collect the fee, and return to clinical practice. Attorneys who try to extend that physician's role toward anything resembling a fully developed trial expert, rather than accepting the bounded testimony Rule 45 actually authorizes, often find the physician's cooperation and the court's patience both run out at the same time.
+
+## Practical Steps Before Issuing the Subpoena
+
+- **Determine, before drafting, whether the testimony sought is fact testimony about care rendered or a new opinion the physician has never formed** — the answer changes which Rule 45 protections apply and how a motion to quash is likely to be resolved.
+- **Propose a specific, reasonable fee in the subpoena cover letter**, rather than leaving compensation to be negotiated after the physician's office objects.
+- **Confirm HIPAA authorization or a qualified protective order is in place before a records subpoena is served**, since this is a more common point of delay than the subpoena power itself.
+- **Build in time for a motion to quash or modify**, particularly where the testimony sought arguably crosses from fact to opinion — this is not a fight that resolves on the original deposition date in most cases where it is raised at all.
+
+## How ApexMedLaw Supports Attorneys Navigating Non-Party Expert Testimony
+
+When a case calls for testimony from a treating physician or outside specialist who was never retained by either side, we help attorneys draw the line between fact testimony that is readily compellable and opinion testimony that Rule 45 protects, and we help structure a fair compensation proposal before the subpoena is served rather than after a dispute delays the deposition. Where the case calls for a fully developed, retained expert instead, we provide physician experts who are prepared from the outset for the role a compelled witness is never obligated to play.
+
+Contact ApexMedLaw to discuss expert witness strategy for a case involving non-party or treating-physician testimony.
+
+---
+
+*This post is for informational purposes and does not constitute legal advice. Rule 45's protections for non-party experts, and the analogous state-court rules governing subpoenas and witness fees, vary in scope and application and should be confirmed against controlling authority in the forum jurisdiction.*`,
+    faqs: [
+      {
+        question: 'Can a treating physician be forced to testify without being retained as an expert?',
+        answer: 'Yes, as to fact testimony about the care they actually provided — that falls within ordinary subpoena power under Rule 45. They generally cannot be compelled to form and disclose a new expert opinion they never reached during treatment without the subpoenaing party showing substantial need and arranging reasonable compensation.',
+      },
+      {
+        question: 'What protection does Rule 45 give an unretained expert against a subpoena?',
+        answer: 'Rule 45(d)(3)(B) allows a court to quash or modify a subpoena that would require a person who was not retained as an expert to disclose an opinion they have not already formed or published, unless the requesting party shows substantial need and the court ensures reasonable compensation.',
+      },
+      {
+        question: 'Is a compelled expert entitled to a fee, and how much?',
+        answer: 'Testimony that crosses from fact to opinion generally entitles the unretained physician to a reasonable fee beyond the nominal statutory witness fee, reflecting lost clinical time and the involuntary nature of the testimony. Proposing a specific, defensible rate in the subpoena cover letter avoids a later fee dispute.',
+      },
+      {
+        question: 'Does a records subpoena to a non-party physician face the same resistance as a testimony subpoena?',
+        answer: 'Generally no — compelling records is a more straightforward exercise of subpoena power, though HIPAA\'s requirement for a qualified protective order or patient authorization is frequently the actual point of friction rather than the subpoena power itself.',
+      },
+      {
+        question: 'How should attorneys prepare a compelled, non-retained physician for testimony?',
+        answer: 'Expect to spend more time, not less, establishing the precise scope of what the physician is willing to address, since there is no existing retention relationship or case-theory briefing to draw on, and recognize the physician\'s interest in keeping the testimony as narrow as Rule 45 actually requires.',
+      },
+    ],
+  },
 ];
 
 /**
