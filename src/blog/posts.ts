@@ -9315,6 +9315,28 @@ Contact ApexMedLaw to discuss your colonic volvulus litigation case.
  * medical-legal expert-witness firm. Keyed by post slug.
  */
 export const postFaqs: Record<string, BlogPostFAQ[]> = {
+  'daubert-challenge-medical-expert-witness-selection': [
+    {
+      question: 'What does a Daubert challenge actually test?',
+      answer: "Daubert challenges rarely turn on whether an expert is qualified in the abstract. They test whether the specific opinion offered rests on a reliable, articulable methodology, weighing factors such as testability, peer review, error rate, controlling standards, and general acceptance in the relevant medical community.",
+    },
+    {
+      question: "How should attorneys vet a medical expert's qualifications before retaining them?",
+      answer: "Match the specialty to the precise clinical question rather than the general subject matter, and confirm active or recent practice in that exact area. Ask directly about prior exclusions and verify independently, and look at testifying balance between plaintiff and defense work.",
+    },
+    {
+      question: "What makes an expert's methodology hold up under a Daubert challenge?",
+      answer: "The report should state how the opinion was reached — the records reviewed, the guidelines or literature applied, and the reasoning that connects the facts to the conclusion. Causation opinions should include a differential etiology that addresses and rules out alternative causes.",
+    },
+    {
+      question: "Can an expert's prior testimony be used against them?",
+      answer: "Yes. Prior deposition transcripts, trial testimony, and publications are discoverable, and an opinion that contradicts a position the expert took previously invites impeachment. Consistency should be checked before the expert is retained.",
+    },
+    {
+      question: 'How should an expert report be prepared to withstand scrutiny?',
+      answer: "Build the full analytical chain into the written report, since it is often scrutinized at the motion stage before any deposition. Address foreseeable alternative theories proactively, and keep every opinion within the expert's demonstrated area of competence to avoid partial exclusion.",
+    },
+  ],
   'tbi-litigation-neurology-expert-witness': [
     {
       question: 'When does a TBI case need a neurology expert witness?',

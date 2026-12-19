@@ -1243,6 +1243,24 @@ export const divisionFaqs: Record<string, DivisionFAQ[]> = {
       answer: 'Yes. We provide objective opinions for either side, conduct a conflict check, and typically provide a fee schedule and CV within one business day.',
     },
   ],
+  'urology': [
+    {
+      question: 'What urology cases do your experts review?',
+      answer: 'Our board-certified urologists review urologic oncology (prostate, bladder, kidney, and testicular cancer), robotic and minimally invasive surgery, reconstructive urology, general urology including BPH and kidney stones, surgical complications, and urologic prosthetic devices.',
+    },
+    {
+      question: 'Can your experts evaluate delayed diagnosis of urologic cancer?',
+      answer: 'Yes. They assess whether abnormal findings such as hematuria, an elevated PSA, or a renal mass were worked up and followed up appropriately, and whether the delay changed stage, treatment options, or prognosis.',
+    },
+    {
+      question: 'Do your experts review robotic urologic surgery complications?',
+      answer: 'Yes. Our experts evaluate indication, technique, and complication recognition in robot-assisted prostatectomy, cystectomy, and nephrectomy, including ureteral, bowel, and vascular injury.',
+    },
+    {
+      question: 'Do you provide urology experts for both plaintiff and defense?',
+      answer: 'Yes. We provide objective opinions for either side, run a conflict check, and typically provide a fee schedule and CV within one business day.',
+    },
+  ],
   'vascular-surgery': [
     {
       question: 'What vascular surgery cases do your experts review?',
@@ -1839,6 +1857,32 @@ export const divisionContent: Record<string, DivisionContent> = {
     daubert: [
       'Stroke causation opinions use imaging-based penumbra analysis and the number-needed-to-treat data from the major thrombolysis and thrombectomy trials, a reliable and widely accepted methodology.',
       'We use vascular neurologists with active acute-stroke practice so the standard-of-care opinion reflects current protocols and survives Daubert scrutiny.',
+    ],
+  },
+  'urology': {
+    overview: [
+      'Urology cases span cancer diagnosis, elective and oncologic surgery, and device and reconstructive care — where liability often turns on whether a warning sign was followed up, whether a procedure was indicated and performed with appropriate technique, and whether a complication was recognized in time.',
+      'Our board-certified urologists maintain active clinical and operative practice across urologic oncology, robotic and reconstructive surgery, and general urology. They evaluate diagnostic follow-up, surgical indication and technique, informed consent, and postoperative complication management.',
+    ],
+    caseTypes: [
+      'Delayed diagnosis of prostate, bladder, kidney, or testicular cancer',
+      'Hematuria and elevated-PSA workup and follow-up',
+      'Robot-assisted prostatectomy, cystectomy, and nephrectomy complications',
+      'Ureteral, urethral, and bladder injury — recognition and repair',
+      'Kidney stone and BPH treatment decisions and complications',
+      'Inflatable penile prosthesis and urologic device complications',
+      'Informed consent for urologic procedures',
+    ],
+    expertQuestions: [
+      'Was an abnormal finding (hematuria, PSA, renal mass) evaluated and followed up within the standard of care?',
+      'Was the urologic procedure indicated, and was the chosen approach appropriate?',
+      'Was the surgical technique consistent with the standard of care?',
+      'Was an intraoperative or postoperative complication recognized and managed in time?',
+      'More likely than not, would timely diagnosis or intervention have changed the outcome?',
+    ],
+    daubert: [
+      'We match the expert to the urologic subspecialty and procedure at issue — oncology, robotic, reconstructive, or general urology — supporting admissibility through directly relevant clinical and operative experience.',
+      'Causation opinions are grounded in urologic guidelines and the outcome literature for the specific condition, keeping the analysis tied to the facts of the case.',
     ],
   },
   'vascular-surgery': {
