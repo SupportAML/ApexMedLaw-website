@@ -8820,7 +8820,7 @@ Contact ApexMedLaw to discuss expert witness engagement practices for your case.
       },
       {
         question: 'What attorney-expert communications are still discoverable despite Rule 26(b)(4)(C)?',
-        answer: 'Three categories remain discoverable: communications about the expert\\'s compensation, communications identifying facts or data the attorney provided that the expert considered, and communications identifying assumptions the attorney provided that the expert relied on in forming opinions.',
+        answer: 'Three categories remain discoverable: communications about the expert\'s compensation, communications identifying facts or data the attorney provided that the expert considered, and communications identifying assumptions the attorney provided that the expert relied on in forming opinions.',
       },
       {
         question: 'Does Rule 26(b)(4) protection apply to treating physicians testifying as fact witnesses?',
@@ -8900,7 +8900,7 @@ Contact ApexMedLaw to discuss expert witness support for a pseudotumor cerebri o
       },
       {
         question: 'How is causation established in IIH vision-loss cases?',
-        answer: 'An expert must place the patient\\'s documented exam findings at each visit onto the known progression from early papilledema to visual field constriction to optic atrophy, and explain whether earlier intervention would more likely than not have preserved vision that was ultimately lost.',
+        answer: 'An expert must place the patient\'s documented exam findings at each visit onto the known progression from early papilledema to visual field constriction to optic atrophy, and explain whether earlier intervention would more likely than not have preserved vision that was ultimately lost.',
       },
       {
         question: 'Why does visual field testing matter more than visual acuity in these cases?',
