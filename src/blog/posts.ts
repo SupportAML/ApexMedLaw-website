@@ -9469,6 +9469,84 @@ Contact ApexMedLaw to discuss your esophageal variceal hemorrhage case.
       },
     ],
   },
+  {
+    slug: 'emtala-patient-dumping-malpractice-expert-witness',
+    title: 'EMTALA Claims: What Attorneys Need to Know About Patient Dumping',
+    metaDescription: 'A litigation guide to EMTALA claims: how attorneys prove a hospital failed to screen, stabilize, or properly transfer an emergency patient.',
+    date: '2026-12-22',
+    author: 'AML Editorial',
+    keywords: [
+      'EMTALA expert witness',
+      'EMTALA lawsuit',
+      'patient dumping malpractice',
+      'emergency room transfer liability',
+      'EMTALA screening requirement',
+      'hospital stabilization duty',
+    ],
+    content: `Medical malpractice attorneys often encounter a fact pattern that looks, at first glance, like an ordinary missed-diagnosis case: a patient presents to an emergency department, is examined briefly, and is discharged or transferred, only to deteriorate shortly afterward. What frequently goes unrecognized is that the same facts can also support a federal claim under the Emergency Medical Treatment and Labor Act — a statute passed to stop hospitals from turning away or transferring patients who could not pay, and one that imposes obligations distinct from, and in some ways easier to prove than, a traditional negligence claim. Attorneys who evaluate these cases solely through a standard-of-care lens are leaving a viable, differently structured cause of action on the table.
+
+## EMTALA Asks a Different Question Than Malpractice Does
+
+**EMTALA does not require proof that a hospital's screening or treatment fell below the generally accepted medical standard — it requires proof that the hospital failed to screen or treat this patient the way it screens and treats other patients presenting with similar symptoms.** This is the disparate-treatment standard that federal courts have developed around the statute's screening requirement, and it is a meaningfully different inquiry from the standard-of-care analysis that drives a state malpractice claim. A screening exam can be clinically deficient under ordinary negligence principles and still comply with EMTALA, so long as it matched what the hospital's own protocols and practices call for. Conversely, a hospital that deviates from its own written triage protocol or its typical practice pattern for a given complaint — skipping a workup step it routinely performs for similar patients — can violate EMTALA even where an individual physician's judgment might otherwise be defensible.
+
+## The Screening Obligation
+
+**Every patient who presents to a Medicare-participating hospital's emergency department requesting examination or treatment is entitled to an appropriate medical screening exam sufficient to determine whether an emergency medical condition exists.** The exam has to be the one the hospital would ordinarily provide to any patient presenting with that complaint — not a cursory look that falls short of the facility's own stated triage and workup protocols. Attorneys evaluating a potential claim should request the hospital's screening and triage policies for the relevant complaint category and compare them directly against what was actually documented for this patient, since a gap between written policy and actual practice is frequently where the claim is built.
+
+## The Stabilization Requirement
+
+**Once an emergency medical condition is identified, the hospital must stabilize the patient before discharge or transfer, meaning the treating physician must determine, within reasonable medical probability, that no material deterioration is likely during transfer or that the patient has otherwise been stabilized.** This is a clinical judgment that should appear in the chart in substance, not merely in a boilerplate transfer certification form. A patient discharged or transferred with ongoing hemodynamic instability, unaddressed abnormal vital signs, or an unresolved emergent finding — without documentation reflecting a genuine stabilization assessment — presents a strong basis for an EMTALA stabilization claim independent of whatever the ultimate diagnosis turns out to have been.
+
+## Appropriate Transfer Requirements
+
+**When a patient has not been stabilized but requires transfer because the originating hospital lacks the capability or capacity to treat the condition, EMTALA imposes specific procedural requirements: physician certification of the medical necessity for transfer, confirmation that the receiving facility has agreed to accept the patient and has the capacity to treat, transfer of all relevant medical records, and use of qualified transport personnel and equipment.** A transfer missing a documented receiving-facility acceptance, lacking the required physician certification, or sending an unstable patient by a transport method inadequate for their condition is a procedural EMTALA violation that can exist even where the underlying clinical decision to transfer was reasonable.
+
+## On-Call Specialist Obligations
+
+**Hospitals with emergency departments must maintain an on-call list of physicians available to provide stabilizing treatment, and a failure to have an appropriate specialist respond when called — or an unreasonable delay in response that contributes to a deterioration or a transfer that would otherwise have been unnecessary — is itself a recognized basis for liability.** The on-call roster and any documented call-time log for the date in question are therefore frequently as important to obtain as the clinical chart itself.
+
+## Who Can Be Sued, and What EMTALA Does Not Reach
+
+**EMTALA creates a private right of action against the hospital, not, in most circuits, a separate federal cause of action against the individual treating physician — though the Department of Health and Human Services can pursue civil penalties against a physician directly.** Attorneys should plead EMTALA against the hospital and pursue the treating physician, where appropriate, through the parallel state-law malpractice claim, since the two theories rest on different legal elements and are evaluated by different experts and different evidence even when they arise from the same emergency department visit.
+
+## Critical Documentation for Case Evaluation
+
+Attorneys evaluating a potential EMTALA claim should obtain the emergency department log showing arrival and screening times, the complete screening exam and triage documentation, the full vital sign trend from arrival through disposition, the hospital's written screening and transfer policies for the relevant presenting complaint, any transfer certification and documented receiving-facility acceptance, and the on-call specialist schedule and response log for the relevant shift.
+
+## How ApexMedLaw Supports EMTALA Litigation
+
+EMTALA claims require an expert who understands both the clinical presentation at issue and how a hospital's own emergency department actually operates — what its triage and screening protocols call for, and how a stabilization assessment should read when it is done properly. Our physician experts bring active emergency medicine and relevant specialty experience to this analysis.
+
+We provide review of screening and triage documentation against a hospital's own stated protocols, clinical opinions on whether a patient was genuinely stabilized before discharge or transfer, and evaluation of transfer documentation and on-call response records to support both EMTALA and parallel state malpractice claims.
+
+Contact ApexMedLaw to discuss your EMTALA or emergency department litigation case.
+
+---
+
+*This post is for informational purposes and does not constitute legal advice. EMTALA's screening and stabilization standards are federally defined, but their application and interaction with state malpractice law vary by circuit and jurisdiction and should be confirmed against controlling authority before case strategy is finalized.*`,
+    faqs: [
+      {
+        question: 'What is EMTALA and who can be sued under it?',
+        answer: 'EMTALA is a federal statute requiring Medicare-participating hospitals with emergency departments to provide an appropriate medical screening exam and, if an emergency condition is found, to stabilize the patient or arrange an appropriate transfer. The statute creates a private right of action against the hospital; it generally does not create a separate federal claim against the individual treating physician, though the physician\'s conduct is central to proving the hospital\'s violation.',
+      },
+      {
+        question: 'How is an EMTALA claim different from an ordinary malpractice claim?',
+        answer: 'EMTALA does not ask whether the physician met the generally accepted standard of care for the diagnosis ultimately missed. It asks a narrower question: did the hospital screen this patient the same way it screens every other patient with similar symptoms, and did it stabilize or properly transfer them once an emergency condition was identified. A screening exam can be careless and still satisfy EMTALA if it was not disparate from the hospital\'s own standard practice, which is why many plaintiffs plead EMTALA and state malpractice claims together.',
+      },
+      {
+        question: 'What does \'stabilized\' mean under EMTALA?',
+        answer: 'A patient is stabilized when, within reasonable medical probability, no material deterioration is likely to result from or occur during a transfer. The determination is clinical and case-specific, and the record should show the treating physician\'s contemporaneous assessment that the patient\'s condition would not worsen in transit, not simply that a bed was available elsewhere.',
+      },
+      {
+        question: 'What records should attorneys request in a potential EMTALA case?',
+        answer: 'The emergency department log showing time of arrival and time of screening, the full screening exam and any triage notes, vital sign trends from arrival through transfer or discharge, the hospital\'s own screening and transfer policies, any transfer certification and receiving facility\'s acceptance, and the on-call specialist roster for the date in question.',
+      },
+      {
+        question: 'What kind of expert supports an EMTALA claim?',
+        answer: 'An expert with active emergency medicine or relevant specialty experience who can speak to what a hospital\'s own screening and stabilization practices typically look like, and who can compare the patient\'s actual workup against that hospital\'s disparate-treatment baseline rather than a generic national standard.',
+      },
+    ],
+  },
 ];
 
 /**
