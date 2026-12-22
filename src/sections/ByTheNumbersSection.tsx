@@ -51,10 +51,10 @@ export function ByTheNumbersSection() {
       <div className="absolute inset-0 neural-bg opacity-[0.04]" />
       <div ref={sectionRef} className="relative z-10 max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-semibold text-brass-light">
             By The Numbers
           </span>
-          <h2 className="text-display-lg font-bold text-white mt-3">
+          <h2 className="text-display-lg font-medium text-white mt-3">
             Proven Track Record
           </h2>
         </div>
@@ -66,7 +66,7 @@ export function ByTheNumbersSection() {
               key={i}
               className="metric-card bg-white/5 border border-white/10 rounded-xl p-5 text-center opacity-0"
             >
-              <div className="text-3xl lg:text-4xl font-bold text-electric mb-1">
+              <div className="text-3xl lg:text-4xl font-display text-brass-light mb-1">
                 {metric.value}{metric.suffix}
               </div>
               <div className="text-sm text-white/60">{metric.label}</div>
@@ -76,7 +76,7 @@ export function ByTheNumbersSection() {
 
         {/* Case types we handle */}
         <div className="text-center">
-          <p className="text-white/50 text-sm uppercase tracking-widest mb-4">
+          <p className="text-white/50 text-sm mb-4">
             Case Types We Handle
           </p>
           <div className="flex flex-wrap justify-center gap-2">

@@ -33,7 +33,7 @@ export function TestimonySection() {
           {/* Main content */}
           <div className="mb-14">
             <div className="max-w-2xl space-y-6">
-              <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-full text-sm font-medium">
+              <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-md text-sm font-medium">
                 Expert Testimony
               </span>
 
@@ -60,7 +60,7 @@ export function TestimonySection() {
               <Button
                 onClick={scrollToContact}
                 size="lg"
-                className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-0.5 hover:shadow-lg inline-flex items-center gap-2"
+                className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all inline-flex items-center gap-2"
               >
                 Discuss Your Case
                 <ArrowRight size={20} />
@@ -73,10 +73,10 @@ export function TestimonySection() {
             {services.map((service, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-5 shadow-md border border-border hover:border-electric/30 hover:shadow-lg transition-colors"
+                className="bg-white rounded-xl p-5 shadow-md border border-border hover:border-electric/30 transition-colors"
               >
                 <service.icon size={24} className="text-electric mb-3" />
-                <h4 className="font-semibold text-foreground mb-1">{service.title}</h4>
+                <h4 className="font-medium text-foreground mb-1">{service.title}</h4>
                 <p className="text-sm text-text-secondary">{service.description}</p>
               </div>
             ))}

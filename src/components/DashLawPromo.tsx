@@ -29,8 +29,8 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
         <FileSearch size={28} className="text-electric" />
       </div>
       <div className="flex-1 space-y-2">
-        <p className="text-xs font-semibold tracking-widest uppercase text-electric">New from our team · DashLaw</p>
-        <h2 className="font-display text-2xl lg:text-3xl font-bold text-foreground">
+        <p className="text-xs font-semibold text-electric">New from our team · DashLaw</p>
+        <h2 className="font-display text-2xl lg:text-3xl font-medium text-foreground">
           Know the record better than opposing counsel.
         </h2>
         <p className="text-slate-600 max-w-2xl">
@@ -42,7 +42,7 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
         href={href}
         target="_blank"
         rel="noopener"
-        className="shrink-0 inline-flex items-center justify-center gap-2 bg-electric hover:bg-electric/90 text-white font-medium px-7 py-4 rounded-full transition-all hover:-translate-y-0.5 hover:shadow-lg"
+        className="shrink-0 inline-flex items-center justify-center gap-2 bg-electric hover:bg-electric/90 text-white font-medium px-7 py-4 rounded-md transition-all"
       >
         Try DashLaw free
         <ArrowRight size={18} />
@@ -62,14 +62,13 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
       { page: 'p. 31', tag: 'Imaging', text: 'MRI: acute right MCA infarct' },
     ];
     return (
-      <section aria-label="DashLaw" className={`relative w-full bg-navy text-white overflow-hidden ${className}`}>
-        <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-electric/20 blur-3xl pointer-events-none" />
+      <section aria-label="DashLaw" className={`relative w-full bg-electric text-white overflow-hidden ${className}`}>
         <div className="relative max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-16 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div>
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-electric/20 text-electric text-xs font-semibold tracking-widest uppercase">
+            <span className="inline-flex items-center gap-2 text-brass-light text-sm font-medium">
               <FileSearch size={14} /> New from our team
             </span>
-            <h2 className="mt-4 font-display text-3xl lg:text-5xl font-bold leading-tight">
+            <h2 className="mt-4 font-display text-3xl lg:text-5xl font-medium leading-tight">
               Meet DashLaw. Know the record better than opposing counsel.
             </h2>
             <p className="mt-4 text-white/80 text-base lg:text-lg max-w-xl">
@@ -79,7 +78,7 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
             <ul className="mt-5 space-y-2">
               {points.map((point) => (
                 <li key={point} className="flex items-start gap-2 text-sm lg:text-base text-white/90">
-                  <CheckCircle size={18} className="mt-0.5 shrink-0 text-electric" />
+                  <CheckCircle size={18} className="mt-0.5 shrink-0 text-brass-light" />
                   {point}
                 </li>
               ))}
@@ -89,12 +88,12 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
                 href={href}
                 target="_blank"
                 rel="noopener"
-                className="inline-flex items-center justify-center gap-2 bg-electric hover:bg-electric/90 text-white font-semibold px-7 py-4 rounded-full transition-all hover:-translate-y-0.5 hover:shadow-lg"
+                className="inline-flex items-center justify-center gap-2 bg-white hover:bg-white/90 text-navy font-medium px-7 py-4 rounded-md transition-all"
               >
                 Try DashLaw free
                 <ArrowRight size={18} />
               </a>
-              <span className="text-sm text-white/60">Free plan, no credit card needed.</span>
+              <span className="text-sm text-white/75">Free plan, no credit card needed.</span>
             </div>
           </div>
           <div className="hidden md:block" aria-hidden="true">
@@ -108,15 +107,15 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
               <div className="p-5 space-y-3">
                 {notes.map((note) => (
                   <div key={note.page} className="flex gap-3 p-3 rounded-xl border border-slate-200">
-                    <span className="shrink-0 h-fit px-2 py-1 rounded-md bg-electric/10 text-electric text-xs font-bold">{note.page}</span>
+                    <span className="shrink-0 h-fit px-2 py-1 rounded bg-electric/10 text-electric text-xs font-semibold">{note.page}</span>
                     <div>
-                      <span className="block text-xs font-semibold uppercase tracking-wider text-slate-400">{note.tag}</span>
+                      <span className="block text-xs font-semibold text-slate-400">{note.tag}</span>
                       <span className="block text-sm">{note.text}</span>
                     </div>
                   </div>
                 ))}
                 <div className="p-3 rounded-xl bg-navy text-white text-sm">
-                  <span className="block text-xs text-electric font-semibold mb-1">Ask DashLaw</span>
+                  <span className="block text-xs text-brass-light font-semibold mb-1">Ask DashLaw</span>
                   When was weakness first charted? <span className="text-white/70">03:40, see p. 22.</span>
                 </div>
               </div>
@@ -136,7 +135,7 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
           rel="noopener"
           className="group flex items-center justify-center gap-3 px-4 py-3 text-sm lg:text-base"
         >
-          <FileSearch size={18} className="hidden sm:block shrink-0 text-electric" />
+          <FileSearch size={18} className="hidden sm:block shrink-0 text-brass-light" />
           <span className="text-center">
             <span className="font-semibold">New from our team: DashLaw.</span>{' '}
             <span className="text-white/80">
@@ -144,7 +143,7 @@ export function DashLawPromo({ variant = 'band', source, placement, className = 
               Free to start.
             </span>
           </span>
-          <span className="shrink-0 inline-flex items-center gap-1 font-semibold text-electric group-hover:text-white transition-colors whitespace-nowrap">
+          <span className="shrink-0 inline-flex items-center gap-1 font-semibold text-brass-light group-hover:text-white transition-colors whitespace-nowrap">
             Try it free <ArrowRight size={16} />
           </span>
         </a>

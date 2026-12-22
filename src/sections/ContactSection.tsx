@@ -130,13 +130,13 @@ export function ContactSection() {
             {/* Content */}
             <div className="space-y-8">
               <div>
-                <span className="inline-block px-4 py-2 bg-electric/20 text-electric rounded-full text-sm font-medium mb-4">
+                <span className="inline-block text-brass-light text-sm font-medium mb-4">
                   Retain an Expert
                 </span>
                 <h2 className="display-heading text-display-lg text-white mb-4">
                   SUBMIT A
                   <br />
-                  <span className="text-electric">CASE INQUIRY</span>
+                  <span className="text-brass-light">CASE INQUIRY</span>
                 </h2>
                 <p className="text-lg text-white/70 leading-relaxed">
                   Tell us about your case, timeline, and specialty needs. We respond
@@ -146,7 +146,7 @@ export function ContactSection() {
 
               {/* What Happens Next */}
               <div className="bg-white/5 border border-white/10 rounded-xl p-5">
-                <p className="text-white/90 font-semibold text-sm mb-4 uppercase tracking-wider">
+                <p className="text-white/90 font-semibold text-sm mb-4">
                   What Happens Next
                 </p>
                 <div className="space-y-3">
@@ -154,8 +154,8 @@ export function ContactSection() {
                     const Icon = step.icon;
                     return (
                       <div key={i} className="flex items-center gap-3">
-                        <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-electric/20 flex-shrink-0">
-                          <Icon size={16} className="text-electric" />
+                        <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-white/10 flex-shrink-0">
+                          <Icon size={16} className="text-brass-light" />
                         </div>
                         <span className="text-white/70 text-sm">
                           <span className="text-white/40 font-mono text-xs mr-2">{i + 1}.</span>
@@ -171,10 +171,10 @@ export function ContactSection() {
               <div className="space-y-4">
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
-                  className="flex items-center gap-4 text-white/80 hover:text-electric transition-colors group"
+                  className="flex items-center gap-4 text-white/80 hover:text-white transition-colors group"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-white/10 group-hover:bg-electric/20 flex items-center justify-center transition-colors">
-                    <Mail size={22} className="text-electric" />
+                  <div className="w-12 h-12 rounded-xl bg-white/10 group-hover:bg-white/20 flex items-center justify-center transition-colors">
+                    <Mail size={22} className="text-brass-light" />
                   </div>
                   <div>
                     <p className="text-sm text-white/50">Email</p>
@@ -184,7 +184,7 @@ export function ContactSection() {
 
                 <div className="flex items-center gap-4 text-white/80">
                   <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center">
-                    <MapPin size={22} className="text-electric" />
+                    <MapPin size={22} className="text-brass-light" />
                   </div>
                   <div>
                     <p className="text-sm text-white/50">Coverage</p>
@@ -199,7 +199,7 @@ export function ContactSection() {
                   href="https://linkedin.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center hover:bg-electric transition-colors"
+                  className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
                 >
                   <Linkedin size={22} className="text-white" />
                 </a>
@@ -207,7 +207,7 @@ export function ContactSection() {
                   href="https://twitter.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center hover:bg-electric transition-colors"
+                  className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
                 >
                   <Twitter size={22} className="text-white" />
                 </a>
@@ -222,7 +222,7 @@ export function ContactSection() {
                     <div className="w-20 h-20 rounded-full bg-electric/10 flex items-center justify-center mb-6">
                       <CheckCircle size={40} className="text-electric" />
                     </div>
-                    <h3 className="font-display font-bold text-2xl text-foreground mb-3">
+                    <h3 className="font-display font-medium text-2xl text-foreground mb-3">
                       Inquiry Received
                     </h3>
                     <p className="text-text-secondary">
@@ -409,7 +409,7 @@ export function ContactSection() {
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-full transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                      className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-md transition-all flex items-center justify-center gap-2"
                     >
                       {isSubmitting ? (
                         <>

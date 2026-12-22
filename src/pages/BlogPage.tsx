@@ -7,23 +7,6 @@ import { SEO } from '@/components/SEO';
 import { BreadcrumbSchema } from '@/components/SEOSchemas';
 
 // Division-keyed gradient palettes for blog card headers
-const categoryGradients: Record<string, string> = {
-  neurology: 'from-blue-600 to-blue-800',
-  'critical care': 'from-teal-600 to-teal-800',
-  gastroenterology: 'from-purple-600 to-purple-800',
-  pain: 'from-amber-600 to-amber-800',
-  default: 'from-slate-600 to-slate-800',
-};
-
-function getGradient(keywords: string[]): string {
-  const joined = keywords.join(' ').toLowerCase();
-  if (joined.includes('neuro') || joined.includes('tbi') || joined.includes('stroke') || joined.includes('brain')) return categoryGradients.neurology;
-  if (joined.includes('icu') || joined.includes('critical') || joined.includes('sepsis')) return categoryGradients['critical care'];
-  if (joined.includes('gi') || joined.includes('gastro') || joined.includes('colon') || joined.includes('endoscop')) return categoryGradients.gastroenterology;
-  if (joined.includes('pain') || joined.includes('opioid')) return categoryGradients.pain;
-  return categoryGradients.default;
-}
-
 function getCategory(keywords: string[]): string {
   const joined = keywords.join(' ').toLowerCase();
   if (joined.includes('neuro') || joined.includes('tbi') || joined.includes('stroke') || joined.includes('brain')) return 'Neurology';
@@ -91,15 +74,15 @@ export function BlogPage() {
           {/* Featured post — full width */}
           {featuredPost && (
             <Link to={`/blog/${featuredPost.slug}`} className="block group mb-10">
-              <article className="bg-white rounded-2xl shadow-xs hover:shadow-card transition-all duration-300 hover:-translate-y-1 border border-clinical-200 overflow-hidden">
+              <article className="bg-white rounded-md border border-border overflow-hidden group-hover:border-electric/40 transition-colors">
                 {/* Gradient header */}
-                <div className={`h-40 lg:h-48 bg-gradient-to-br ${getGradient(featuredPost.keywords)} flex items-end p-6 lg:p-8 relative`}>
+                <div className={`h-40 lg:h-48 bg-navy flex items-end p-6 lg:p-8 relative`}>
                   <div className="absolute top-4 left-6 lg:left-8">
-                    <span className="px-3 py-1 bg-white/20 backdrop-blur-sm text-white text-xs font-semibold rounded-full">
+                    <span className="text-brass-light text-sm font-medium">
                       {getCategory(featuredPost.keywords)}
                     </span>
                   </div>
-                  <h2 className="font-display text-xl lg:text-2xl font-bold text-white leading-tight max-w-2xl">
+                  <h2 className="font-display text-xl lg:text-2xl font-medium text-white leading-tight max-w-2xl">
                     {featuredPost.title}
                   </h2>
                 </div>
@@ -139,10 +122,10 @@ export function BlogPage() {
                   to={`/blog/${post.slug}`}
                   className="block group"
                 >
-                  <article className="bg-white rounded-2xl shadow-xs hover:shadow-card transition-all duration-300 hover:-translate-y-1 border border-clinical-200 overflow-hidden h-full flex flex-col">
+                  <article className="bg-white rounded-md border border-border overflow-hidden group-hover:border-electric/40 transition-colors h-full flex flex-col">
                     {/* Gradient header — smaller */}
-                    <div className={`h-24 bg-gradient-to-br ${getGradient(post.keywords)} flex items-end p-5 relative`}>
-                      <span className="absolute top-3 left-5 px-2.5 py-0.5 bg-white/20 backdrop-blur-sm text-white text-xs font-semibold rounded-full">
+                    <div className={`h-24 bg-navy flex items-end p-5 relative`}>
+                      <span className="absolute top-3 left-5 text-brass-light text-sm font-medium">
                         {getCategory(post.keywords)}
                       </span>
                     </div>
@@ -160,7 +143,7 @@ export function BlogPage() {
                           {post.readMinutes} min
                         </span>
                       </div>
-                      <h2 className="font-display text-lg font-bold text-foreground mb-2 group-hover:text-electric transition-colors leading-snug">
+                      <h2 className="font-display text-lg font-medium text-foreground mb-2 group-hover:text-electric transition-colors leading-snug">
                         {post.title}
                       </h2>
                       <p className="text-text-secondary text-sm leading-relaxed mb-4 line-clamp-2 flex-grow">
@@ -170,7 +153,7 @@ export function BlogPage() {
                         {post.keywords.slice(0, 2).map((kw) => (
                           <span
                             key={kw}
-                            className="flex items-center gap-1 text-xs px-2 py-0.5 bg-electric/5 text-electric rounded-full"
+                            className="flex items-center gap-1 text-xs px-2 py-0.5 bg-electric/5 text-electric rounded-md"
                           >
                             <Tag size={9} />
                             {kw}

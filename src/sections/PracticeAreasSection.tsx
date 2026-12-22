@@ -76,7 +76,7 @@ export function PracticeAreasSection() {
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
           <div className="text-center mb-12 lg:mb-16">
-            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-full text-sm font-medium mb-4">
+            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-md text-sm font-medium mb-4">
               Our Expertise
             </span>
             <h2 className="display-heading text-display-lg text-foreground mb-4">
@@ -93,7 +93,7 @@ export function PracticeAreasSection() {
             {practiceAreas.map((area, index) => (
               <div
                 key={index}
-                className="group relative bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-2 cursor-pointer overflow-hidden"
+                className="group relative bg-white rounded-2xl p-6 shadow-md transition-all duration-300 cursor-pointer overflow-hidden"
               >
                 <div className="relative z-10">
                   <div className="w-14 h-14 rounded-xl bg-electric/10 flex items-center justify-center mb-4">
@@ -102,7 +102,7 @@ export function PracticeAreasSection() {
                       className="text-electric"
                     />
                   </div>
-                  <h3 className="font-display font-bold text-lg text-foreground mb-2">
+                  <h3 className="font-display font-medium text-lg text-foreground mb-2">
                     {area.title}
                   </h3>
                   <p className="text-sm text-text-secondary">
@@ -115,14 +115,14 @@ export function PracticeAreasSection() {
 
           {/* Specialties Bar */}
           <div className="bg-white rounded-2xl shadow-lg p-6 lg:p-8 mb-8">
-            <h3 className="font-display font-bold text-xl text-foreground mb-4 text-center">
+            <h3 className="font-display font-medium text-xl text-foreground mb-4 text-center">
               SPECIALTIES COVERED
             </h3>
             <div className="flex flex-wrap justify-center gap-3">
               {specialties.map((specialty, index) => (
                 <span
                   key={index}
-                  className="px-4 py-2 bg-clinical rounded-full text-sm font-medium text-foreground hover:bg-electric/10 hover:text-electric transition-colors cursor-default"
+                  className="px-4 py-2 bg-clinical rounded-md text-sm font-medium text-foreground hover:bg-electric/10 hover:text-electric transition-colors cursor-default"
                 >
                   {specialty}
                 </span>
@@ -134,7 +134,7 @@ export function PracticeAreasSection() {
           <div className="text-center">
             <Button
               onClick={scrollToContact}
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all inline-flex items-center gap-2"
             >
               Request CVs, Fee Schedule, Documents
               <ArrowRight size={20} />

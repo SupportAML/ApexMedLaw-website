@@ -62,7 +62,7 @@ export function ServicesSection() {
           <Button
             onClick={scrollToContact}
             variant="outline"
-            className="w-fit mt-6 border-electric text-electric hover:bg-electric hover:text-white font-medium px-6 py-3 rounded-full transition-all flex items-center gap-2"
+            className="w-fit mt-6 border-electric text-electric hover:bg-electric hover:text-white font-medium px-6 py-3 rounded-md transition-all flex items-center gap-2"
           >
             Request CV & Fee Schedule
             <ArrowRight size={18} />

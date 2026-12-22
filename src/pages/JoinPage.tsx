@@ -134,11 +134,11 @@ export function JoinPage() {
           <div className="absolute inset-0 neural-bg opacity-[0.05]" />
           <div className="relative z-10 w-full px-6 lg:px-12">
             <div className="max-w-5xl mx-auto text-center">
-              <span className="inline-block px-4 py-2 bg-electric/20 text-electric rounded-full text-sm font-medium mb-6">
+              <span className="inline-block text-brass-light text-sm font-medium mb-6">
                 For Physicians
               </span>
               <h1 className="display-heading text-display-lg text-white mb-6">
-                Join Our Expert <span className="text-electric">Witness Network</span>
+                Join Our Expert Witness Network
               </h1>
               <p className="text-lg lg:text-xl text-white/70 max-w-2xl mx-auto">
                 List your profile for free. Get matched with attorneys seeking your specialty.
@@ -159,7 +159,7 @@ export function JoinPage() {
                     <div className="w-10 h-10 rounded-xl bg-electric/10 flex items-center justify-center mb-3">
                       <Icon size={20} className="text-electric" />
                     </div>
-                    <h3 className="font-display font-bold text-foreground text-sm mb-1">{b.title}</h3>
+                    <h3 className="font-display font-medium text-foreground text-sm mb-1">{b.title}</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">{b.description}</p>
                   </div>
                 );
@@ -176,7 +176,7 @@ export function JoinPage() {
                 <div className="w-20 h-20 rounded-full bg-electric/10 flex items-center justify-center mx-auto mb-6">
                   <CheckCircle size={40} className="text-electric" />
                 </div>
-                <h2 className="font-display font-bold text-2xl text-foreground mb-3">
+                <h2 className="font-display font-medium text-2xl text-foreground mb-3">
                   Application Received
                 </h2>
                 <p className="text-muted-foreground max-w-md mx-auto mb-6">
@@ -197,7 +197,7 @@ export function JoinPage() {
                     <UserPlus size={22} className="text-electric" />
                   </div>
                   <div>
-                    <h2 className="font-display font-bold text-xl text-foreground">
+                    <h2 className="font-display font-medium text-xl text-foreground">
                       Physician Application
                     </h2>
                     <p className="text-sm text-muted-foreground">Takes about 5 minutes</p>
@@ -207,7 +207,7 @@ export function JoinPage() {
                 <form onSubmit={handleSubmit} className="space-y-6">
                   {/* Personal Info */}
                   <div>
-                    <h3 className="font-display font-semibold text-foreground text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                    <h3 className="font-display font-medium text-foreground text-sm mb-4 flex items-center gap-2">
                       <span className="w-6 h-6 rounded-full bg-electric text-white text-xs flex items-center justify-center">1</span>
                       Personal Information
                     </h3>
@@ -233,7 +233,7 @@ export function JoinPage() {
 
                   {/* Professional Info */}
                   <div>
-                    <h3 className="font-display font-semibold text-foreground text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                    <h3 className="font-display font-medium text-foreground text-sm mb-4 flex items-center gap-2">
                       <span className="w-6 h-6 rounded-full bg-electric text-white text-xs flex items-center justify-center">2</span>
                       Professional Background
                     </h3>
@@ -265,7 +265,7 @@ export function JoinPage() {
 
                   {/* Expert Witness Experience */}
                   <div>
-                    <h3 className="font-display font-semibold text-foreground text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                    <h3 className="font-display font-medium text-foreground text-sm mb-4 flex items-center gap-2">
                       <span className="w-6 h-6 rounded-full bg-electric text-white text-xs flex items-center justify-center">3</span>
                       Expert Witness Experience
                     </h3>
@@ -295,7 +295,7 @@ export function JoinPage() {
 
                   {/* States Licensed */}
                   <div>
-                    <h3 className="font-display font-semibold text-foreground text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                    <h3 className="font-display font-medium text-foreground text-sm mb-4 flex items-center gap-2">
                       <span className="w-6 h-6 rounded-full bg-electric text-white text-xs flex items-center justify-center">4</span>
                       States Licensed
                     </h3>
@@ -325,7 +325,7 @@ export function JoinPage() {
 
                   {/* Bio */}
                   <div>
-                    <h3 className="font-display font-semibold text-foreground text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                    <h3 className="font-display font-medium text-foreground text-sm mb-4 flex items-center gap-2">
                       <span className="w-6 h-6 rounded-full bg-electric text-white text-xs flex items-center justify-center">5</span>
                       Professional Bio
                     </h3>
@@ -348,7 +348,7 @@ export function JoinPage() {
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-full transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                    className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-md transition-all flex items-center justify-center gap-2"
                   >
                     {isSubmitting ? (
                       <>

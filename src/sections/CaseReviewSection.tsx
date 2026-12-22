@@ -26,7 +26,7 @@ export function CaseReviewSection() {
         <div className="w-full max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Content */}
           <div className="space-y-6">
-            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-full text-sm font-medium">
+            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-md text-sm font-medium">
               Case Review
             </span>
 
@@ -45,7 +45,7 @@ export function CaseReviewSection() {
             <Button
               onClick={scrollToContact}
               size="lg"
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all inline-flex items-center gap-2"
             >
               Submit Records for Review
               <ArrowRight size={20} />
@@ -68,10 +68,10 @@ export function CaseReviewSection() {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="bg-white rounded-xl p-4 shadow-md hover:shadow-lg transition-shadow"
+                  className="bg-white rounded-xl p-4 shadow-md transition-shadow"
                 >
                   <feature.icon size={24} className="text-electric mb-2" />
-                  <h4 className="font-semibold text-sm text-foreground mb-1">
+                  <h4 className="font-medium text-sm text-foreground mb-1">
                     {feature.title}
                   </h4>
                   <p className="text-xs text-text-secondary">{feature.description}</p>

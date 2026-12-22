@@ -68,10 +68,10 @@ export function ApexTeamSection() {
     <section id="team" className="relative w-full py-16 lg:py-24 px-6 lg:px-12 bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-12">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-medium text-brass">
             Founders & Leadership
           </span>
-          <h2 className="text-display-lg font-bold text-navy mt-3 mb-4">
+          <h2 className="text-display-lg font-medium text-navy mt-3 mb-4">
             Founded & Led by Duke-Trained, Double Board-Certified Physicians
           </h2>
           <p className="text-lg text-slate-600">
@@ -80,12 +80,12 @@ export function ApexTeamSection() {
         </div>
 
         {/* Horizontal leader cards — photo beside bio */}
-        <div className="space-y-6 lg:space-y-8 mb-10 lg:mb-12">
+        <div className="border-t border-border mb-16 lg:mb-20">
           {leaders.map((leader, index) => (
-            <div key={index} className="flex flex-col md:flex-row gap-6 lg:gap-8 bg-clinical rounded-2xl border border-slate-200 p-5 lg:p-6">
+            <div key={index} className="flex flex-col md:flex-row gap-6 lg:gap-12 py-8 lg:py-10 border-b border-border">
               {/* Photo — constrained to ~320px */}
-              <div className="flex-shrink-0 w-32 sm:w-40 md:w-[280px] lg:w-[320px]">
-                <div className="relative overflow-hidden rounded-xl">
+              <div className="flex-shrink-0 w-40 sm:w-48 md:w-[240px] lg:w-[280px]">
+                <div className="relative overflow-hidden rounded-md">
                   <div className="aspect-[4/5]">
                     <img loading="lazy" decoding="async"
                       src={leader.photo}
@@ -98,10 +98,10 @@ export function ApexTeamSection() {
 
               {/* Bio */}
               <div className="flex-grow flex flex-col justify-center">
-                <p className="text-electric font-semibold text-sm mb-1">
+                <p className="text-brass font-medium text-sm mb-1">
                   {leader.title}
                 </p>
-                <h3 className="text-2xl font-bold text-navy mb-1">
+                <h3 className="text-2xl font-medium text-navy mb-1">
                   {leader.name}
                 </h3>
                 <p className="text-slate-500 text-sm mb-2">
@@ -121,7 +121,7 @@ export function ApexTeamSection() {
                   {leader.highlights.map((h, i) => (
                     <span
                       key={i}
-                      className="inline-flex items-center px-3 py-1 bg-electric/10 text-electric text-xs font-semibold rounded-full"
+                      className="inline-flex items-center px-2.5 py-1 border border-border text-slate-700 text-xs font-medium rounded"
                     >
                       {h}
                     </span>
@@ -134,10 +134,10 @@ export function ApexTeamSection() {
 
         {/* How We Select Our Experts */}
         <div className="max-w-2xl mb-8">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-medium text-brass">
             How We Select Our Experts
           </span>
-          <h3 className="text-2xl lg:text-3xl font-bold text-navy mt-3 mb-3">
+          <h3 className="text-2xl lg:text-3xl font-medium text-navy mt-3 mb-3">
             A Carefully Curated Network — Not a Directory
           </h3>
           <p className="text-slate-600 leading-relaxed">
@@ -146,19 +146,17 @@ export function ApexTeamSection() {
         </div>
 
         {/* Trait badges: compact */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 border-t border-border">
           {traits.map((trait, index) => {
             const Icon = trait.icon;
             return (
               <div
                 key={index}
                 title={trait.description}
-                className="flex items-center gap-2 lg:gap-3 px-3 py-2.5 lg:p-4 bg-clinical rounded-xl border border-slate-200"
+                className="flex items-center gap-3 py-4 border-b border-border"
               >
-                <div className="flex items-center justify-center h-8 w-8 shrink-0 rounded-lg bg-teal/10">
-                  <Icon className="h-4 w-4 text-teal" />
-                </div>
-                <h4 className="font-semibold text-navy text-sm leading-tight">{trait.title}</h4>
+                <Icon className="h-4 w-4 shrink-0 text-electric" />
+                <h4 className="font-medium text-navy text-sm leading-tight">{trait.title}</h4>
               </div>
             );
           })}
@@ -167,7 +165,7 @@ export function ApexTeamSection() {
           href="https://code-medical-ethics.ama-assn.org/ethics-opinions/medical-testimony"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block mt-4 text-xs text-teal underline hover:text-electric transition-colors"
+          className="inline-block mt-5 text-sm text-teal underline hover:text-electric transition-colors"
         >
           Every expert follows the AMA Code of Medical Ethics on medical testimony
         </a>

@@ -33,10 +33,10 @@ export function ApexServicesSection() {
     <section id="services" className="relative w-full py-16 lg:py-24 px-6 lg:px-12 bg-clinical">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-12">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-medium text-brass">
             Our Services
           </span>
-          <h2 className="text-display-lg font-bold text-navy mt-3 mb-4">
+          <h2 className="text-display-lg font-medium text-navy mt-3 mb-4">
             End-to-End Litigation Support
           </h2>
           <p className="text-lg text-slate-600">
@@ -51,12 +51,10 @@ export function ApexServicesSection() {
               <div key={index} className="group">
                 <div className="flex gap-4">
                   <div className="flex-shrink-0">
-                    <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-electric/10 group-hover:bg-electric/20 transition-colors">
-                      <Icon className="h-6 w-6 text-electric" />
-                    </div>
+                    <Icon className="h-6 w-6 text-electric mt-1" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-navy mb-2">
+                    <h3 className="text-lg font-medium text-navy mb-2">
                       {service.title}
                     </h3>
                     <p className="text-slate-600 leading-relaxed">
@@ -73,7 +71,7 @@ export function ApexServicesSection() {
           <Button
             onClick={scrollToContact}
             size="lg"
-            className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg flex items-center gap-2"
+            className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all flex items-center gap-2"
           >
             Schedule a Consultation
             <ArrowRight size={20} />

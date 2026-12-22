@@ -36,10 +36,10 @@ export function ApexApproachSection() {
     <section id="approach" className="relative w-full py-16 lg:py-24 px-6 lg:px-12 bg-clinical">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-12">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-medium text-brass">
             How We Work
           </span>
-          <h2 className="text-display-lg font-bold text-navy mt-3 mb-4">
+          <h2 className="text-display-lg font-medium text-navy mt-3 mb-4">
             Efficient Process. Thorough Results.
           </h2>
           <p className="text-lg text-slate-600">
@@ -64,7 +64,7 @@ export function ApexApproachSection() {
 
                 {/* Content */}
                 <div className="flex-grow pb-2">
-                  <h3 className="text-lg font-semibold text-navy mb-1">
+                  <h3 className="text-lg font-medium text-navy mb-1">
                     {step.title}
                   </h3>
                   <p className="text-slate-600 leading-relaxed text-[15px]">

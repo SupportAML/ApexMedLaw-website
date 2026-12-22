@@ -65,7 +65,7 @@ export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
     return (
       <div className="flex flex-col items-center text-center py-10">
         <CheckCircle size={40} className="text-electric mb-4" />
-        <h3 className="font-display font-bold text-2xl text-navy mb-2">Case received</h3>
+        <h3 className="font-display font-medium text-2xl text-navy mb-2">Case received</h3>
         <p className="text-slate-600 max-w-md">
           We'll run a conflict check and reply within one business day with {specialty.toLowerCase()} expert
           availability, a CV and our fee schedule.
@@ -139,7 +139,7 @@ export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
         type="submit"
         disabled={isSubmitting}
         size="lg"
-        className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full flex items-center gap-2"
+        className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md flex items-center gap-2"
       >
         {isSubmitting ? 'Sending...' : 'Send this case for review'}
         <Send size={18} />

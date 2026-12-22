@@ -22,15 +22,15 @@ export function HeroSection() {
             {/* Content - static, always visible; light text for contrast on dark hero bg */}
             <div className="space-y-6">
               <div>
-                <span className="inline-flex items-center gap-2 px-4 py-2 bg-electric/20 text-white rounded-full text-sm font-medium">
-                  <span className="w-2 h-2 bg-electric rounded-full animate-pulse" />
+                <span className="inline-flex items-center gap-2 px-4 py-2 bg-electric/20 text-white rounded-md text-sm font-medium">
+                  <span className="w-2 h-2 bg-electric rounded-full" />
                   Available Nationwide
                 </span>
               </div>
 
               <h1 className="display-heading text-display-xl text-white">
                 NATIONWIDE NETWORK OF
-                <span className="text-electric"> ELITE</span>
+                <span className="text-brass-light"> ELITE</span>
                 <br />
                 NEUROLOGY EXPERTS
               </h1>
@@ -45,7 +45,7 @@ export function HeroSection() {
                 <Button
                   onClick={scrollToContact}
                   size="lg"
-                  className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg flex items-center gap-2"
+                  className="bg-white hover:bg-white/90 text-navy font-medium px-8 py-6 rounded-md transition-all flex items-center gap-2"
                 >
                   Submit a Case Inquiry
                   <ArrowRight size={20} />
@@ -55,10 +55,10 @@ export function HeroSection() {
               <div className="flex items-center gap-4 pt-2">
                 <a
                   href="tel:9193077949"
-                  className="flex items-center gap-2 text-white hover:text-electric transition-colors"
+                  className="flex items-center gap-2 text-white hover:text-white transition-colors"
                 >
                   <div className="w-10 h-10 rounded-full bg-electric/10 flex items-center justify-center">
-                    <Phone size={18} className="text-electric" />
+                    <Phone size={18} className="text-brass-light" />
                   </div>
                   <span className="font-medium">(919) 307-7949</span>
                 </a>
@@ -78,7 +78,7 @@ export function HeroSection() {
 
               <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
                 <div className="w-12 h-12 rounded-full bg-electric/10 flex items-center justify-center">
-                  <Award size={24} className="text-electric" />
+                  <Award size={24} className="text-brass-light" />
                 </div>
                 <div>
                   <p className="font-bold text-foreground">Duke Trained</p>
@@ -95,7 +95,7 @@ export function HeroSection() {
                 {stats.map((stat, index) => (
                   <div key={index} className="flex items-center gap-3 lg:gap-4">
                     <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-xl bg-electric/10 flex items-center justify-center flex-shrink-0">
-                      <stat.icon size={20} className="text-electric" />
+                      <stat.icon size={20} className="text-brass-light" />
                     </div>
                     <div>
                       <p className="text-lg lg:text-2xl font-bold text-foreground">

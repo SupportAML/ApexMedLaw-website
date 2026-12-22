@@ -83,7 +83,7 @@ function renderMarkdown(content: string) {
 
     if (line.startsWith('### ')) {
       elements.push(
-        <h3 key={key++} className="font-display text-xl font-bold text-foreground mt-8 mb-3">
+        <h3 key={key++} className="font-display text-xl font-medium text-foreground mt-8 mb-3">
           {renderInline(line.slice(4))}
         </h3>
       );
@@ -91,7 +91,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <h2
           key={key++}
-          className="font-display text-2xl font-bold text-foreground mt-10 mb-4"
+          className="font-display text-2xl font-medium text-foreground mt-10 mb-4"
         >
           {renderInline(line.slice(3))}
         </h2>
@@ -233,7 +233,7 @@ export function BlogPostPage() {
               {post.keywords.map((kw) => (
                 <span
                   key={kw}
-                  className="flex items-center gap-1 text-xs px-2.5 py-1 bg-electric/5 text-electric rounded-full"
+                  className="flex items-center gap-1 text-xs px-2.5 py-1 bg-electric/5 text-electric rounded-md"
                 >
                   <Tag size={10} />
                   {kw}
@@ -257,13 +257,13 @@ export function BlogPostPage() {
           {/* FAQ — visible copy of the FAQPage structured data */}
           {current && current.faqs.length > 0 && (
             <section className="mt-16 pt-10 border-t border-clinical-200">
-              <h2 className="font-display text-xl font-bold text-foreground mb-6">
+              <h2 className="font-display text-xl font-medium text-foreground mb-6">
                 Frequently Asked Questions
               </h2>
               <div className="space-y-6">
                 {current.faqs.map((f) => (
                   <div key={f.question}>
-                    <h3 className="font-semibold text-foreground mb-2">{f.question}</h3>
+                    <h3 className="font-medium text-foreground mb-2">{f.question}</h3>
                     <p className="text-text-secondary leading-relaxed">{f.answer}</p>
                   </div>
                 ))}
@@ -274,7 +274,7 @@ export function BlogPostPage() {
           {/* Related specialties */}
           {relatedDivisions.length > 0 && (
             <div className="mt-16 pt-10 border-t border-clinical-200">
-              <h2 className="font-display text-xl font-bold text-foreground mb-4">
+              <h2 className="font-display text-xl font-medium text-foreground mb-4">
                 Related Specialties
               </h2>
               <div className="flex flex-wrap gap-2">
@@ -285,7 +285,7 @@ export function BlogPostPage() {
                     <Link
                       key={divSlug}
                       to={`/divisions/${divSlug}`}
-                      className="inline-flex items-center gap-1.5 text-sm bg-electric/5 text-electric hover:bg-electric/10 px-4 py-2 rounded-full transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm bg-electric/5 text-electric hover:bg-electric/10 px-4 py-2 rounded-md transition-colors"
                     >
                       <Stethoscope size={14} />
                       {name} Expert Witnesses
@@ -300,7 +300,7 @@ export function BlogPostPage() {
           {/* Related experts */}
           {relatedExperts.length > 0 && (
             <div className="mt-12">
-              <h2 className="font-display text-xl font-bold text-foreground mb-5">
+              <h2 className="font-display text-xl font-medium text-foreground mb-5">
                 Related Experts
               </h2>
               <div className="grid sm:grid-cols-2 gap-4">
@@ -314,7 +314,7 @@ export function BlogPostPage() {
                       <img loading="lazy" decoding="async" src={doc.photo} alt={doc.name} className="w-full h-full object-cover" />
                     </div>
                     <div className="min-w-0">
-                      <h3 className="font-display font-bold text-sm text-foreground truncate group-hover:text-electric transition-colors">
+                      <h3 className="font-display font-medium text-sm text-foreground truncate group-hover:text-electric transition-colors">
                         {doc.name}
                       </h3>
                       <p className="text-xs text-text-secondary truncate">{doc.role}</p>
@@ -328,7 +328,7 @@ export function BlogPostPage() {
           {/* Related reading */}
           {relatedReading.length > 0 && (
             <div className="mt-12">
-              <h2 className="font-display text-xl font-bold text-foreground mb-5">
+              <h2 className="font-display text-xl font-medium text-foreground mb-5">
                 Continue Reading
               </h2>
               <div className="space-y-3">

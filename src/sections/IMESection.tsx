@@ -51,7 +51,7 @@ export function IMESection() {
                     <feature.icon size={20} className="text-emerald" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-sm text-foreground">
+                    <h4 className="font-medium text-sm text-foreground">
                       {feature.title}
                     </h4>
                     <p className="text-xs text-text-secondary">{feature.description}</p>
@@ -63,7 +63,7 @@ export function IMESection() {
             <Button
               onClick={scrollToContact}
               size="lg"
-              className="bg-emerald hover:bg-emerald/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
+              className="bg-emerald hover:bg-emerald/90 text-white font-medium px-8 py-6 rounded-full transition-all inline-flex items-center gap-2"
             >
               Schedule an IME
               <ArrowRight size={20} />

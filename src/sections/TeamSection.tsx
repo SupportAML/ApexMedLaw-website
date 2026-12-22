@@ -24,7 +24,7 @@ export function TeamSection() {
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
           <div className="text-center mb-12 lg:mb-16">
-            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-full text-sm font-medium mb-4">
+            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-md text-sm font-medium mb-4">
               Our Team
             </span>
             <h2 className="display-heading text-display-lg text-foreground mb-4">
@@ -38,7 +38,7 @@ export function TeamSection() {
 
           {/* Leadership Team */}
           <div className="mb-12">
-            <h3 className="font-display font-bold text-xl text-foreground mb-6 text-center">
+            <h3 className="font-display font-medium text-xl text-foreground mb-6 text-center">
               LEADERSHIP
             </h3>
             <div
@@ -48,21 +48,21 @@ export function TeamSection() {
                 <div
                   key={doctor.slug}
                   onClick={() => setSelectedDoctor(doctor)}
-                  className="group bg-clinical rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+                  className="group bg-clinical rounded-3xl overflow-hidden shadow-md transition-all duration-300 cursor-pointer"
                 >
                   <div className="flex flex-col sm:flex-row">
                     <div className="sm:w-2/5 aspect-[3/4] sm:aspect-auto overflow-hidden">
                       <img loading="lazy" decoding="async"
                         src={doctor.photo}
                         alt={doctor.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        className="w-full h-full object-cover transition-transform duration-500"
                       />
                     </div>
                     <div className="sm:w-3/5 p-5 lg:p-6 flex flex-col justify-center">
-                      <span className="text-xs font-semibold text-electric uppercase tracking-wider mb-1">
+                      <span className="text-xs font-medium text-brass mb-1">
                         {doctor.title}
                       </span>
-                      <h4 className="font-display font-bold text-lg text-foreground mb-1">
+                      <h4 className="font-display font-medium text-lg text-foreground mb-1">
                         {doctor.name}
                       </h4>
                       <p className="text-sm text-text-secondary mb-3">{doctor.role}</p>
@@ -70,7 +70,7 @@ export function TeamSection() {
                         {doctor.credentials.slice(0, 2).map((cred, i) => (
                           <span
                             key={i}
-                            className="inline-flex items-center gap-1 text-xs bg-white px-2 py-1 rounded-full"
+                            className="inline-flex items-center gap-1 text-xs bg-white px-2 py-1 rounded-md"
                           >
                             <Award size={12} className="text-electric" />
                             {cred}
@@ -98,7 +98,7 @@ export function TeamSection() {
 
           {/* Ancillary Team */}
           <div className="mb-12">
-            <h3 className="font-display font-bold text-xl text-foreground mb-6 text-center">
+            <h3 className="font-display font-medium text-xl text-foreground mb-6 text-center">
               ANCILLARY PHYSICIAN PARTNERS
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:gap-6">
@@ -106,17 +106,17 @@ export function TeamSection() {
                 <div
                   key={doctor.slug}
                   onClick={() => setSelectedDoctor(doctor)}
-                  className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+                  className="group bg-white border border-border rounded-2xl overflow-hidden shadow-sm transition-all duration-300 cursor-pointer"
                 >
                   <div className="aspect-[3/4] overflow-hidden">
                     <img loading="lazy" decoding="async"
                       src={doctor.photo}
                       alt={doctor.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover transition-transform duration-500"
                     />
                   </div>
                   <div className="p-4">
-                    <h4 className="font-display font-bold text-sm text-foreground mb-1 line-clamp-1">
+                    <h4 className="font-display font-medium text-sm text-foreground mb-1 line-clamp-1">
                       {doctor.name}
                     </h4>
                     <p className="text-xs text-text-secondary mb-2">{doctor.role}</p>
@@ -142,7 +142,7 @@ export function TeamSection() {
           <div className="text-center">
             <Button
               onClick={scrollToContact}
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all inline-flex items-center gap-2"
             >
               Request Full Team Credentials
               <ArrowRight size={20} />
@@ -170,10 +170,10 @@ export function TeamSection() {
                 />
               </div>
               <div className="md:col-span-2">
-                <span className="text-sm font-semibold text-electric uppercase tracking-wider">
+                <span className="text-sm font-medium text-brass">
                   {selectedDoctor.title}
                 </span>
-                <h3 className="font-display font-bold text-2xl text-foreground mt-1 mb-1">
+                <h3 className="font-display font-medium text-2xl text-foreground mt-1 mb-1">
                   {selectedDoctor.name}
                 </h3>
                 <p className="text-text-secondary mb-4">{selectedDoctor.role}</p>
@@ -182,7 +182,7 @@ export function TeamSection() {
                   {selectedDoctor.credentials.map((cred, i) => (
                     <span
                       key={i}
-                      className="inline-flex items-center gap-1 text-xs bg-electric/10 text-electric px-3 py-1 rounded-full"
+                      className="inline-flex items-center gap-1 text-xs bg-electric/10 text-electric px-3 py-1 rounded-md"
                     >
                       <GraduationCap size={12} />
                       {cred}

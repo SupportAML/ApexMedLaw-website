@@ -24,13 +24,13 @@ export function CaseReviewCTA({
   return (
     <section className={`relative w-full py-16 lg:py-20 px-6 lg:px-12 bg-navy text-white ${className}`}>
       <div className="max-w-3xl mx-auto text-center space-y-6">
-        <h2 className="text-display-lg font-bold">{heading}</h2>
+        <h2 className="text-display-lg font-medium">{heading}</h2>
         <p className="text-lg text-slate-300">{subtext}</p>
         <div className="flex flex-wrap gap-4 justify-center pt-2">
           <Link to="/#contact">
             <Button
               size="lg"
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg flex items-center gap-2"
+              className="bg-white hover:bg-white/90 text-navy font-medium px-8 py-6 rounded-md transition-all flex items-center gap-2"
             >
               Request a Case Review
               <ArrowRight size={20} />
@@ -40,7 +40,7 @@ export function CaseReviewCTA({
             <Button
               size="lg"
               variant="outline"
-              className="bg-transparent border-white/20 text-white hover:bg-white/10 hover:text-white font-medium px-8 py-6 rounded-full flex items-center gap-2"
+              className="bg-transparent border-white/20 text-white hover:bg-white/10 hover:text-white font-medium px-8 py-6 rounded-md flex items-center gap-2"
             >
               <Phone size={18} />
               (919) 307-7949

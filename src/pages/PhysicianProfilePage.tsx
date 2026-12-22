@@ -42,7 +42,7 @@ export function PhysicianProfilePage() {
         <Navigation />
         <main className="pt-24 pb-16 px-6 lg:px-12">
           <div className="max-w-3xl mx-auto text-center py-20">
-            <h1 className="font-display font-bold text-2xl text-foreground mb-4">Expert Not Found</h1>
+            <h1 className="font-display font-medium text-2xl text-foreground mb-4">Expert Not Found</h1>
             <p className="text-muted-foreground mb-6">The physician profile you're looking for doesn't exist.</p>
             <Link to="/experts">
               <Button variant="outline" className="rounded-full">
@@ -98,7 +98,7 @@ export function PhysicianProfilePage() {
             <div className="max-w-5xl mx-auto">
               <Link
                 to="/experts"
-                className="inline-flex items-center gap-2 text-white/60 hover:text-electric transition-colors text-sm mb-8"
+                className="inline-flex items-center gap-2 text-white/60 hover:text-white transition-colors text-sm mb-8"
               >
                 <ArrowLeft size={16} /> Back to Experts
               </Link>
@@ -117,7 +117,7 @@ export function PhysicianProfilePage() {
                       {physician.name}
                     </h1>
                     {physician.featured && (
-                      <Badge className="bg-electric/20 text-electric border-0">{physician.title}</Badge>
+                      <Badge className="bg-white/10 text-white border-0">{physician.title}</Badge>
                     )}
                   </div>
                   <p className="text-lg text-white/70 mb-4">{physician.role}</p>
@@ -135,7 +135,7 @@ export function PhysicianProfilePage() {
                         <Link
                           key={cat}
                           to={`/divisions/${cat}`}
-                          className="inline-flex items-center gap-1 text-xs bg-electric/15 text-electric hover:bg-electric/25 px-3 py-1.5 rounded-full transition-colors"
+                          className="inline-flex items-center gap-1 text-xs bg-electric/15 text-brass-light hover:bg-electric/25 px-3 py-1.5 rounded-md transition-colors"
                         >
                           {name}
                         </Link>
@@ -156,13 +156,13 @@ export function PhysicianProfilePage() {
               <div className="lg:col-span-2 space-y-10">
                 {/* Bio */}
                 <div>
-                  <h2 className="font-display font-bold text-xl text-foreground mb-4">About</h2>
+                  <h2 className="font-display font-medium text-xl text-foreground mb-4">About</h2>
                   <p className="text-muted-foreground leading-relaxed whitespace-pre-line">{physician.bio}</p>
                 </div>
 
                 {/* Credentials */}
                 <div>
-                  <h2 className="font-display font-bold text-xl text-foreground mb-4">
+                  <h2 className="font-display font-medium text-xl text-foreground mb-4">
                     Training & Credentials
                   </h2>
                   <div className="space-y-3">
@@ -177,7 +177,7 @@ export function PhysicianProfilePage() {
 
                 {/* Specialties */}
                 <div>
-                  <h2 className="font-display font-bold text-xl text-foreground mb-4">Specialties Covered</h2>
+                  <h2 className="font-display font-medium text-xl text-foreground mb-4">Specialties Covered</h2>
                   <div className="flex flex-wrap gap-2">
                     {physician.categories.map((cat) => {
                       const name = getSpecialtyName(cat);
@@ -196,7 +196,7 @@ export function PhysicianProfilePage() {
                 {/* Related Reading */}
                 {relatedReading.length > 0 && (
                   <div>
-                    <h2 className="font-display font-bold text-xl text-foreground mb-4">Related Reading</h2>
+                    <h2 className="font-display font-medium text-xl text-foreground mb-4">Related Reading</h2>
                     <div className="space-y-3">
                       {relatedReading.slice(0, 4).map((p) => (
                         <Link
@@ -218,14 +218,14 @@ export function PhysicianProfilePage() {
               {/* Sidebar */}
               <div className="space-y-6">
                 <div className="bg-white rounded-2xl border border-border p-6 sticky top-24">
-                  <h3 className="font-display font-bold text-lg text-foreground mb-4">
+                  <h3 className="font-display font-medium text-lg text-foreground mb-4">
                     Retain This Expert
                   </h3>
                   <p className="text-sm text-muted-foreground mb-6">
                     Submit a case inquiry to request availability, CV, and fee schedule for {physician.name.split(',')[0]}.
                   </p>
                   <Link to="/#contact">
-                    <Button className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-3 rounded-full flex items-center justify-center gap-2 mb-3">
+                    <Button className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-3 rounded-md flex items-center justify-center gap-2 mb-3">
                       <Mail size={16} />
                       Request a Case Review
                     </Button>

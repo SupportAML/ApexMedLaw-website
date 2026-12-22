@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { ChevronDown, ArrowRight, MessageCircle } from 'lucide-react';
+import { ChevronDown, ArrowRight } from 'lucide-react';
 import { faqs } from '@/sections/faqData';
 
 export function FAQSection() {
@@ -20,7 +20,7 @@ export function FAQSection() {
         <div className="max-w-4xl mx-auto">
           {/* Heading */}
           <div className="text-center mb-12">
-            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-full text-sm font-medium mb-4">
+            <span className="inline-block px-4 py-2 bg-electric/10 text-electric rounded-md text-sm font-medium mb-4">
               FAQ
             </span>
             <h2 className="display-heading text-display-lg text-foreground mb-4">
@@ -32,17 +32,17 @@ export function FAQSection() {
           </div>
 
           {/* FAQ Accordion */}
-          <div className="space-y-3 mb-12">
+          <div className="border-t border-border mb-14">
             {faqs.map((faq, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl shadow-sm overflow-hidden"
+                className="border-b border-border"
               >
                 <button
                   onClick={() => toggleFaq(index)}
-                  className="w-full flex items-center justify-between p-5 text-left hover:bg-clinical/50 transition-colors"
+                  className="w-full flex items-center justify-between py-5 text-left hover:text-electric transition-colors"
                 >
-                  <span className="font-semibold text-foreground pr-4">
+                  <span className="font-medium text-foreground pr-4 text-lg">
                     {faq.question}
                   </span>
                   <ChevronDown
@@ -57,7 +57,7 @@ export function FAQSection() {
                     openIndex === index ? 'max-h-48' : 'max-h-0'
                   }`}
                 >
-                  <p className="px-5 pb-5 text-text-secondary leading-relaxed">
+                  <p className="pb-5 pr-10 text-slate-600 leading-relaxed">
                     {faq.answer}
                   </p>
                 </div>
@@ -66,11 +66,8 @@ export function FAQSection() {
           </div>
 
           {/* CTA */}
-          <div className="bg-white rounded-3xl shadow-lg p-8 text-center">
-            <div className="w-16 h-16 rounded-full bg-electric/10 flex items-center justify-center mx-auto mb-4">
-              <MessageCircle size={32} className="text-electric" />
-            </div>
-            <h3 className="font-display font-bold text-xl text-foreground mb-2">
+          <div className="border-t border-border pt-10">
+                        <h3 className="font-display font-medium text-xl text-foreground mb-2">
               Still have questions?
             </h3>
             <p className="text-text-secondary mb-6">
@@ -78,7 +75,7 @@ export function FAQSection() {
             </p>
             <Button
               onClick={scrollToContact}
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg inline-flex items-center gap-2"
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-md transition-all inline-flex items-center gap-2"
             >
               Contact Us
               <ArrowRight size={20} />

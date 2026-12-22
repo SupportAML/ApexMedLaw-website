@@ -15,7 +15,6 @@ const navLinks = [
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [scrollProgress, setScrollProgress] = useState(0);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -23,12 +22,6 @@ export function Navigation() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
 
-      // Calculate scroll progress
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      if (docHeight > 0) {
-        setScrollProgress(Math.min(scrollTop / docHeight, 1));
-      }
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
@@ -59,73 +52,78 @@ export function Navigation() {
     });
   };
 
+  const [open, setOpen] = useState(false);
+  const go = (link: (typeof navLinks)[number]) => {
+    setOpen(false);
+    if (!('isRoute' in link && link.isRoute)) scrollToSection(link.href);
+  };
+  const linkCls = 'text-sm font-medium text-foreground/80 hover:text-electric transition-colors whitespace-nowrap';
+
   return (
-    <>
-      <nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-lg'
-            : 'bg-white/80 backdrop-blur-sm'
-        }`}
-      >
-        {/* Scroll progress bar */}
-        <div
-          className="absolute top-0 left-0 h-[2px] bg-electric transition-none z-10"
-          style={{ width: `${scrollProgress * 100}%` }}
-        />
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 bg-background border-b transition-colors ${
+        isScrolled ? 'border-border' : 'border-transparent'
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+        <div className="flex items-center justify-between h-16 lg:h-20">
+          <Link to="/" aria-label="ApexMedLaw home" className="flex items-center shrink-0" onClick={() => setOpen(false)}>
+            <img src="/logo.png" alt="ApexMedLaw" className="h-10 lg:h-12 w-auto object-contain" />
+          </Link>
 
-        <div className="w-full px-6 lg:px-12">
-          <div className="flex items-center justify-between h-20 lg:h-24">
-            {/* Logo */}
-            <Link
-              to="/"
-              aria-label="ApexMedLaw home"
-              className="flex items-center shrink-0"
+          {/* Desktop */}
+          <div className="hidden md:flex items-center gap-7">
+            {navLinks.map((link) =>
+              'isRoute' in link && link.isRoute ? (
+                <Link key={link.label} to={link.href} className={linkCls}>{link.label}</Link>
+              ) : (
+                <button key={link.label} onClick={() => go(link)} className={linkCls}>{link.label}</button>
+              )
+            )}
+            <Button
+              onClick={() => scrollToSection('#contact')}
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-5 h-10 text-sm rounded-md"
             >
-              <img
-                src="/logo.png"
-                alt="ApexMedLaw"
-                className="h-12 sm:h-14 lg:h-16 w-auto object-contain"
-              />
-            </Link>
+              Request a consult
+            </Button>
+          </div>
 
-            {/* Navigation links + CTA */}
-            <div className="flex items-center gap-2 sm:gap-4 lg:gap-6 min-w-0 flex-1 justify-end">
-              <div className="flex items-center gap-2 sm:gap-3 lg:gap-6 flex-wrap justify-end">
-                {navLinks.map((link) =>
-                  'isRoute' in link && link.isRoute ? (
-                    <Link
-                      key={link.label}
-                      to={link.href}
-                      className="text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap"
-                    >
-                      {link.label}
-                      <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
-                    </Link>
-                  ) : (
-                    <button
-                      key={link.label}
-                      onClick={() => scrollToSection(link.href)}
-                      className="text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap"
-                    >
-                      {link.label}
-                      <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
-                    </button>
-                  )
-                )}
-              </div>
-              <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-              <Button
-                onClick={() => scrollToSection('#contact')}
-                className="bg-electric hover:bg-electric/90 text-white font-medium px-3 py-1.5 sm:px-5 sm:py-2 text-xs sm:text-sm rounded-full transition-transform hover:-translate-y-0.5"
-              >
-                Request a consult
-              </Button>
-              </div>
-            </div>
+          {/* Mobile toggle */}
+          <button
+            type="button"
+            className="md:hidden -mr-2 p-2 text-foreground"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            onClick={() => setOpen((v) => !v)}
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
+              {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 8h16M4 16h16" />}
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <div id="mobile-menu" className="md:hidden border-t border-border bg-background">
+          <div className="px-6 py-3 flex flex-col">
+            {navLinks.map((link) =>
+              'isRoute' in link && link.isRoute ? (
+                <Link key={link.label} to={link.href} onClick={() => setOpen(false)} className="py-3.5 text-base font-medium text-foreground border-b border-border">
+                  {link.label}
+                </Link>
+              ) : (
+                <button key={link.label} onClick={() => go(link)} className="py-3.5 text-left text-base font-medium text-foreground border-b border-border">
+                  {link.label}
+                </button>
+              )
+            )}
+            <Button onClick={() => { setOpen(false); scrollToSection('#contact'); }} className="my-4 bg-electric text-white h-11 rounded-md">
+              Request a consult
+            </Button>
           </div>
         </div>
-      </nav>
-    </>
+      )}
+    </nav>
   );
 }

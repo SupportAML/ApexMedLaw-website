@@ -30,11 +30,11 @@ export function RegistryPage() {
           <div className="absolute inset-0 neural-bg opacity-[0.05]" />
           <div className="relative z-10 w-full px-6 lg:px-12">
             <div className="max-w-4xl mx-auto text-center">
-              <span className="inline-block px-4 py-2 bg-electric/20 text-electric rounded-full text-sm font-medium mb-6">
+              <span className="inline-block text-brass-light text-sm font-medium mb-6">
                 Our Expert Network
               </span>
               <h1 className="display-heading text-display-lg text-white mb-6">
-                Board-Certified <span className="text-electric">Medical Experts</span>
+                Board-Certified Medical Experts
               </h1>
               <p className="text-lg lg:text-xl text-white/70 max-w-2xl mx-auto">
                 ApexMedLaw provides expert witnesses across a growing range of medical specialties. Browse our network by specialty below.
@@ -46,12 +46,12 @@ export function RegistryPage() {
         {/* Specialty quick-links */}
         <section className="w-full px-6 lg:px-12 py-10 bg-clinical">
           <div className="max-w-5xl mx-auto">
-            <div className="flex flex-wrap gap-3 justify-center">
+            <div className="flex flex-wrap gap-x-7 gap-y-3 justify-center">
               {specialtiesWithExperts.map((s) => (
                 <a
                   key={s.slug}
                   href={`#${s.slug}`}
-                  className="inline-flex items-center gap-2 bg-white border border-slate-200 hover:border-electric hover:text-electric text-sm font-medium px-4 py-2 rounded-full transition-colors"
+                  className="inline-flex items-center gap-2 text-slate-700 border-b border-border hover:border-electric hover:text-electric text-sm font-medium pb-1 transition-colors"
                 >
                   {s.name}
                   <span className="text-xs text-slate-400">{s.physicians.length}</span>
@@ -71,7 +71,7 @@ export function RegistryPage() {
             <div className="max-w-6xl mx-auto">
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
                 <div>
-                  <h2 className="font-display font-bold text-2xl lg:text-3xl text-foreground mb-1">
+                  <h2 className="font-display font-medium text-2xl lg:text-3xl text-foreground mb-1">
                     {specialty.name}
                   </h2>
                   <p className="text-sm text-muted-foreground">
@@ -92,7 +92,7 @@ export function RegistryPage() {
                     Our network for {specialty.name} is expanding. Contact us to discuss your case.
                   </p>
                   <Link to="/#contact">
-                    <Button variant="outline" className="rounded-full">
+                    <Button variant="outline" className="rounded-md">
                       Request a Specialist
                     </Button>
                   </Link>
@@ -103,17 +103,17 @@ export function RegistryPage() {
                     <Link
                       key={doc.slug}
                       to={`/experts/${doc.slug}`}
-                      className="group bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                      className="group block"
                     >
-                      <div className="aspect-[3/4] overflow-hidden bg-clinical-100">
+                      <div className="aspect-[4/5] overflow-hidden rounded-md bg-clinical-100">
                         <img loading="lazy" decoding="async"
                           src={doc.photo}
                           alt={doc.name}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-cover transition-transform duration-500"
                         />
                       </div>
-                      <div className="p-4">
-                        <h3 className="font-display font-bold text-sm text-foreground mb-1 line-clamp-2">
+                      <div className="pt-3">
+                        <h3 className="font-display font-medium text-sm text-foreground mb-1 line-clamp-2">
                           {doc.name}
                         </h3>
                         <p className="text-xs text-muted-foreground mb-2 line-clamp-1">{doc.role}</p>
@@ -132,7 +132,7 @@ export function RegistryPage() {
         {/* Contact CTA */}
         <section className="w-full px-6 lg:px-12 py-16 lg:py-24 bg-white">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-navy rounded-3xl p-8 lg:p-12 text-center relative overflow-hidden">
+            <div className="bg-navy rounded-xl p-8 lg:p-12 text-center relative overflow-hidden">
               <div className="absolute inset-0 neural-bg opacity-[0.05]" />
               <div className="relative z-10">
                 <h2 className="display-heading text-display-sm text-white mb-4">
@@ -144,13 +144,13 @@ export function RegistryPage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                   <a href="/#contact">
-                    <Button className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-3 rounded-full flex items-center gap-2">
+                    <Button className="bg-white hover:bg-white/90 text-navy font-medium px-8 py-3 rounded-md flex items-center gap-2">
                       <Mail size={18} />
                       Submit a Case Inquiry
                     </Button>
                   </a>
                   <a href="tel:9193077949">
-                    <Button variant="outline" className="text-white border-white/20 hover:bg-white/10 font-medium px-8 py-3 rounded-full flex items-center gap-2">
+                    <Button variant="outline" className="text-white border-white/20 hover:bg-white/10 font-medium px-8 py-3 rounded-md flex items-center gap-2">
                       <Phone size={18} />
                       (919) 307-7949
                     </Button>

@@ -15,7 +15,7 @@ const quickLinks = [
 export function Footer() {
   return (
     <footer className="bg-navy text-white">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           {/* Brand Column */}
           <div className="space-y-4">
@@ -23,7 +23,7 @@ export function Footer() {
               <img loading="lazy" decoding="async"
                 src="/logo.png"
                 alt="ApexMedLaw"
-                className="h-20 w-auto object-contain bg-white rounded-md p-3"
+                className="h-16 w-auto object-contain bg-white rounded-md p-2.5"
               />
             </Link>
             <p className="text-white/60 text-sm leading-relaxed">
@@ -32,14 +32,14 @@ export function Footer() {
             <div className="space-y-2 pt-2">
               <a
                 href="tel:9193077949"
-                className="flex items-center gap-2 text-white/70 hover:text-electric text-sm transition-colors"
+                className="flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors"
               >
                 <Phone size={14} />
                 (919) 307-7949
               </a>
               <a
                 href="mailto:support@apexmedlaw.com"
-                className="flex items-center gap-2 text-white/70 hover:text-electric text-sm transition-colors"
+                className="flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors"
               >
                 <Mail size={14} />
                 support@apexmedlaw.com
@@ -49,7 +49,7 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-display font-semibold text-sm uppercase tracking-widest text-white/40 mb-4">
+            <h4 className="font-display font-medium text-sm text-white/40 mb-4">
               Quick Links
             </h4>
             <ul className="space-y-2.5">
@@ -68,7 +68,7 @@ export function Footer() {
 
           {/* Specialties */}
           <div>
-            <h4 className="font-display font-semibold text-sm uppercase tracking-widest text-white/40 mb-4">
+            <h4 className="font-display font-medium text-sm text-white/40 mb-4">
               Specialties
             </h4>
             <ul className="space-y-2.5">
@@ -87,7 +87,7 @@ export function Footer() {
 
           {/* Legal + Social */}
           <div>
-            <h4 className="font-display font-semibold text-sm uppercase tracking-widest text-white/40 mb-4">
+            <h4 className="font-display font-medium text-sm text-white/40 mb-4">
               Legal
             </h4>
             <ul className="space-y-2.5">

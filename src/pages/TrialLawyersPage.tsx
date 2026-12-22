@@ -179,15 +179,15 @@ export function TrialLawyersPage() {
       <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Trial Lawyers', url: '/trial-lawyers' }]} />
 
       {/* Minimal, distraction-light header: logo + single primary CTA */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-background border-b border-border">
         <div className="w-full px-6 lg:px-12">
           <div className="flex items-center justify-between h-20">
             <Link to="/" aria-label="ApexMedLaw home" className="flex items-center shrink-0">
-              <img loading="lazy" decoding="async" src="/logo.png" alt="ApexMedLaw" className="h-12 lg:h-14 w-auto object-contain" />
+              <img loading="lazy" decoding="async" src="/logo.png" alt="ApexMedLaw" className="h-10 lg:h-12 w-auto object-contain" />
             </Link>
             <Button
               onClick={scrollToForm}
-              className="bg-electric hover:bg-electric/90 text-white font-medium px-4 py-2 sm:px-6 text-xs sm:text-sm rounded-full transition-transform hover:-translate-y-0.5"
+              className="bg-electric hover:bg-electric/90 text-white font-medium px-4 py-2 sm:px-6 text-xs sm:text-sm rounded-md transition-transform"
             >
               Request a Free Case Review
             </Button>
@@ -201,14 +201,14 @@ export function TrialLawyersPage() {
           <div className="absolute inset-0 neural-bg opacity-20" aria-hidden />
           <div className="relative z-10 w-full px-6 lg:px-12">
             <div className="max-w-4xl mx-auto text-center space-y-7">
-              <span className="inline-flex items-center gap-2 px-4 py-2 bg-electric/20 text-white rounded-full text-sm font-medium">
-                <span className="w-2 h-2 bg-electric rounded-full animate-pulse" />
+              <span className="inline-flex items-center gap-2 text-brass-light text-sm font-medium">
+                <span className="w-1.5 h-1.5 bg-brass-light rounded-full" />
                 For Plaintiff PI & Medical-Malpractice Attorneys
               </span>
 
               <h1 className="display-heading text-display-xl text-white">
                 Board-Certified Physician
-                <span className="text-electric"> Expert Witnesses</span>
+                 Expert Witnesses
                 <br />
                 Matched to Your Case
               </h1>
@@ -223,7 +223,7 @@ export function TrialLawyersPage() {
                 <Button
                   onClick={scrollToForm}
                   size="lg"
-                  className="bg-electric hover:bg-electric/90 text-white font-medium px-8 py-6 rounded-full transition-all hover:-translate-y-1 hover:shadow-lg flex items-center gap-2"
+                  className="bg-white hover:bg-white/90 text-navy font-medium px-8 py-6 rounded-md transition-all flex items-center gap-2"
                 >
                   Request a Free Case Review
                   <ArrowRight size={20} />
@@ -232,7 +232,7 @@ export function TrialLawyersPage() {
                   <Button
                     size="lg"
                     variant="outline"
-                    className="bg-transparent border-white/20 text-white hover:bg-white/10 hover:text-white font-medium px-8 py-6 rounded-full flex items-center gap-2"
+                    className="bg-transparent border-white/20 text-white hover:bg-white/10 hover:text-white font-medium px-8 py-6 rounded-md flex items-center gap-2"
                   >
                     Browse Specialties
                     <ArrowRight size={20} />
@@ -243,10 +243,10 @@ export function TrialLawyersPage() {
               <div className="flex items-center justify-center gap-3 pt-2">
                 <a
                   href="tel:9193077949"
-                  className="flex items-center gap-2 text-white hover:text-electric transition-colors"
+                  className="flex items-center gap-2 text-white hover:text-white transition-colors"
                 >
                   <div className="w-10 h-10 rounded-full bg-electric/10 flex items-center justify-center">
-                    <Phone size={18} className="text-electric" />
+                    <Phone size={18} className="text-brass-light" />
                   </div>
                   <span className="font-medium">(919) 307-7949</span>
                 </a>
@@ -259,10 +259,10 @@ export function TrialLawyersPage() {
         <section className="relative w-full py-20 lg:py-24 px-6 lg:px-12 bg-clinical">
           <div className="max-w-7xl mx-auto">
             <div className="max-w-2xl mb-14 mx-auto text-center">
-              <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+              <span className="text-sm font-medium text-brass">
                 Why ApexMedLaw
               </span>
-              <h2 className="text-display-lg font-bold text-navy mt-3">
+              <h2 className="text-display-lg font-medium text-navy mt-3">
                 The Expert Your Case Deserves
               </h2>
             </div>
@@ -273,12 +273,12 @@ export function TrialLawyersPage() {
                 return (
                   <div
                     key={prop.title}
-                    className="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                    className="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm transition-all duration-300"
                   >
                     <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-electric/10 mb-5">
                       <Icon className="h-6 w-6 text-electric" />
                     </div>
-                    <h3 className="text-lg font-semibold text-navy mb-2">{prop.title}</h3>
+                    <h3 className="text-lg font-medium text-navy mb-2">{prop.title}</h3>
                     <p className="text-slate-600 leading-relaxed">{prop.body}</p>
                   </div>
                 );
@@ -290,10 +290,10 @@ export function TrialLawyersPage() {
         {/* SPECIALTIES */}
         <section id="specialties" className="relative w-full py-20 lg:py-24 px-6 lg:px-12 bg-white">
           <div className="max-w-4xl mx-auto text-center">
-            <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+            <span className="text-sm font-medium text-brass">
               Specialties
             </span>
-            <h2 className="text-display-lg font-bold text-navy mt-3 mb-4">
+            <h2 className="text-display-lg font-medium text-navy mt-3 mb-4">
               One Platform, Every Specialty
             </h2>
             <p className="text-lg text-slate-600 mb-10">
@@ -310,7 +310,7 @@ export function TrialLawyersPage() {
                   {s}
                 </span>
               ))}
-              <span className="inline-flex items-center px-5 py-2.5 rounded-full bg-electric/10 border border-electric/20 text-electric font-medium text-sm">
+              <span className="inline-flex items-center px-5 py-2.5 rounded-md bg-electric/10 border border-electric/20 text-electric font-medium text-sm">
                 …and more — ask about your specialty
               </span>
             </div>
@@ -321,10 +321,10 @@ export function TrialLawyersPage() {
         <section className="relative w-full py-20 lg:py-24 px-6 lg:px-12 bg-navy text-white overflow-hidden">
           <div className="absolute inset-0 neural-bg opacity-[0.06]" aria-hidden />
           <div className="relative z-10 max-w-4xl mx-auto text-center">
-            <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+            <span className="text-sm font-medium text-brass">
               Physician-Led
             </span>
-            <h2 className="text-display-lg font-bold mt-3 mb-6">
+            <h2 className="text-display-lg font-medium mt-3 mb-6">
               Built by Physicians, for Plaintiff Attorneys
             </h2>
             <p className="text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto">
@@ -344,7 +344,7 @@ export function TrialLawyersPage() {
                     className="flex items-center gap-3 bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-left"
                   >
                     <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-electric/20 flex-shrink-0">
-                      <Icon size={18} className="text-electric" />
+                      <Icon size={18} className="text-brass-light" />
                     </div>
                     <span className="text-sm font-medium text-white/90">{point.label}</span>
                   </div>
@@ -358,10 +358,10 @@ export function TrialLawyersPage() {
         <section id="case-review" className="relative w-full py-20 lg:py-24 px-6 lg:px-12 bg-clinical">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
-              <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+              <span className="text-sm font-medium text-brass">
                 Free Case Review
               </span>
-              <h2 className="text-display-lg font-bold text-navy mt-3 mb-3">
+              <h2 className="text-display-lg font-medium text-navy mt-3 mb-3">
                 Tell Us About Your Case. We’ll Find Your Expert.
               </h2>
               <p className="text-lg text-slate-600">
@@ -375,7 +375,7 @@ export function TrialLawyersPage() {
                   <div className="w-20 h-20 rounded-full bg-electric/10 flex items-center justify-center mb-6">
                     <CheckCircle size={40} className="text-electric" />
                   </div>
-                  <h3 className="font-display font-bold text-2xl text-foreground mb-3">
+                  <h3 className="font-display font-medium text-2xl text-foreground mb-3">
                     Case Review Requested
                   </h3>
                   <p className="text-text-secondary max-w-md">
@@ -502,7 +502,7 @@ export function TrialLawyersPage() {
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-full transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                    className="w-full bg-electric hover:bg-electric/90 text-white font-medium py-4 rounded-md transition-all flex items-center justify-center gap-2"
                   >
                     {isSubmitting ? (
                       <>

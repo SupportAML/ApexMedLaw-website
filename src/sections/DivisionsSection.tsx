@@ -27,27 +27,27 @@ import {
 } from 'lucide-react';
 
 const divisionMeta: Record<string, { icon: typeof Stethoscope; accent: string }> = {
-  'anesthesiology': { icon: Activity, accent: '#D97706' },
-  'critical-care': { icon: Heart, accent: '#006872' },
-  'emergency-medicine': { icon: Ambulance, accent: '#DC2626' },
-  'epilepsy': { icon: Zap, accent: '#CA8A04' },
-  'family-medicine': { icon: Users, accent: '#16A34A' },
-  'gastroenterology': { icon: Utensils, accent: '#7C3AED' },
-  'internal-medicine': { icon: Hospital, accent: '#0F766E' },
-  'neurocritical-care': { icon: HeartPulse, accent: '#B91C1C' },
-  'neuroimmunology': { icon: ShieldPlus, accent: '#7E22CE' },
-  'neurology': { icon: Brain, accent: '#2563EB' },
-  'neuromuscular-medicine': { icon: Cable, accent: '#0891B2' },
-  'neurosurgery': { icon: Slice, accent: '#0E7490' },
-  'orthopedic-surgery': { icon: Bone, accent: '#9A3412' },
-  'pediatric-neurology': { icon: Baby, accent: '#DB2777' },
-  'pharmacy': { icon: Pill, accent: '#BE185D' },
-  'physical-medicine-rehabilitation': { icon: Accessibility, accent: '#059669' },
-  'radiology': { icon: Scan, accent: '#4338CA' },
-  'spine-surgery': { icon: Spline, accent: '#1D4ED8' },
-  'stroke-vascular-neurology': { icon: Waves, accent: '#0369A1' },
-  'urology': { icon: Droplet, accent: '#C2410C' },
-  'wilderness-medicine': { icon: Mountain, accent: '#15803D' },
+  'anesthesiology': { icon: Activity, accent: '#0E5A5F' },
+  'critical-care': { icon: Heart, accent: '#0E5A5F' },
+  'emergency-medicine': { icon: Ambulance, accent: '#0E5A5F' },
+  'epilepsy': { icon: Zap, accent: '#0E5A5F' },
+  'family-medicine': { icon: Users, accent: '#0E5A5F' },
+  'gastroenterology': { icon: Utensils, accent: '#0E5A5F' },
+  'internal-medicine': { icon: Hospital, accent: '#0E5A5F' },
+  'neurocritical-care': { icon: HeartPulse, accent: '#0E5A5F' },
+  'neuroimmunology': { icon: ShieldPlus, accent: '#0E5A5F' },
+  'neurology': { icon: Brain, accent: '#0E5A5F' },
+  'neuromuscular-medicine': { icon: Cable, accent: '#0E5A5F' },
+  'neurosurgery': { icon: Slice, accent: '#0E5A5F' },
+  'orthopedic-surgery': { icon: Bone, accent: '#0E5A5F' },
+  'pediatric-neurology': { icon: Baby, accent: '#0E5A5F' },
+  'pharmacy': { icon: Pill, accent: '#0E5A5F' },
+  'physical-medicine-rehabilitation': { icon: Accessibility, accent: '#0E5A5F' },
+  'radiology': { icon: Scan, accent: '#0E5A5F' },
+  'spine-surgery': { icon: Spline, accent: '#0E5A5F' },
+  'stroke-vascular-neurology': { icon: Waves, accent: '#0E5A5F' },
+  'urology': { icon: Droplet, accent: '#0E5A5F' },
+  'wilderness-medicine': { icon: Mountain, accent: '#0E5A5F' },
 };
 
 export function DivisionsSection() {
@@ -55,10 +55,10 @@ export function DivisionsSection() {
     <section id="divisions" className="relative w-full py-16 lg:py-24 px-6 lg:px-12 bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-2xl mb-8 lg:mb-10">
-          <span className="text-sm font-semibold text-electric uppercase tracking-widest">
+          <span className="text-sm font-medium text-brass">
             Specialties Covered
           </span>
-          <h2 className="text-display-lg font-bold text-navy mt-3 mb-4">
+          <h2 className="text-display-lg font-medium text-navy mt-3 mb-4">
             Specialized Expertise. One Standard of Excellence.
           </h2>
           <p className="text-lg text-slate-600">
@@ -66,27 +66,27 @@ export function DivisionsSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 lg:gap-3">
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-12 border-t border-border">
           {divisions.map((division) => {
-            const meta = divisionMeta[division.slug] || { icon: Stethoscope, accent: '#2563EB' };
+            const meta = divisionMeta[division.slug] || { icon: Stethoscope, accent: '#0E5A5F' };
             const Icon = meta.icon;
             return (
-              <Link
-                key={division.slug}
-                to={`/divisions/${division.slug}`}
-                title={division.tagline}
-                className="group flex items-center gap-2 lg:gap-3 bg-clinical border border-slate-200 rounded-xl px-3 py-2.5 lg:px-4 lg:py-3 hover:border-slate-300 hover:shadow-md transition-all"
-                style={{ borderLeft: `3px solid ${meta.accent}` }}
-              >
-                <Icon className="hidden sm:block h-4 w-4 shrink-0" style={{ color: meta.accent }} />
-                <span className="flex-1 min-w-0 text-sm lg:text-base font-semibold text-navy leading-tight">
-                  {division.name}
-                </span>
-                <ArrowRight size={14} className="shrink-0 text-slate-400 group-hover:text-navy transition-colors" />
-              </Link>
+              <li key={division.slug} className="border-b border-border">
+                <Link
+                  to={`/divisions/${division.slug}`}
+                  title={division.tagline}
+                  className="group flex items-center gap-3 py-3.5"
+                >
+                  <Icon className="h-4 w-4 shrink-0 text-electric/70" />
+                  <span className="flex-1 min-w-0 text-base font-medium text-navy leading-tight group-hover:text-electric transition-colors">
+                    {division.name}
+                  </span>
+                  <ArrowRight size={14} className="shrink-0 text-slate-400 group-hover:text-electric transition-colors" />
+                </Link>
+              </li>
             );
           })}
-        </div>
+        </ul>
 
         <p className="mt-6 text-sm text-slate-600 text-center">
           Need a different specialty?{' '}
