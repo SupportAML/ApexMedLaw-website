@@ -40,6 +40,7 @@ const routes: string[] = [
   '/experts',
   '/trial-lawyers',
   '/medical-expert-witness',
+  '/missed-stroke-expert-witness',
   '/privacy',
   '/terms',
   ...(divisions as Slugged[]).map((d) => `/divisions/${d.slug}`),

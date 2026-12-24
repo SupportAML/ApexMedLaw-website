@@ -1,0 +1,31 @@
+/* Additions to MedicalExpertWitnessPage.css for the missed stroke page. */
+.mew .faces.four {
+  grid-template-columns: repeat(2, 1fr);
+  justify-self: end;
+  width: 100%;
+  max-width: 620px;
+}
+.mew .faces.four img {
+  aspect-ratio: 1/.86;
+}
+.mew .g3.gap {
+  row-gap: 44px;
+}
+.mew .list {
+  columns: 2;
+  column-gap: 64px;
+  list-style: none;
+}
+.mew .list li {
+  break-inside: avoid;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 900px) {
+  .mew .list {
+    columns: 1;
+  }
+  .mew .faces.four {
+    justify-self: stretch;
+  }
+}

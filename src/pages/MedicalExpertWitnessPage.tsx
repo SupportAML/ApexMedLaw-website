@@ -1,12 +1,8 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SEO } from '@/components/SEO';
-import { FoundUsField } from '@/components/FoundUsField';
+import { AttorneyInquiryForm } from '@/components/AttorneyInquiryForm';
 import { physicians } from '@/data/physicians';
-import { trackLead } from '@/lib/analytics';
 import './MedicalExpertWitnessPage.css';
-
-const CONTACT_EMAIL = 'support@apexmedlaw.com';
 
 const DOCTORS = [
   { photo: '/team_elakil.png', name: "Ahmad Elakil, MD", field: "Neurosurgery" },
@@ -38,74 +34,6 @@ const CASES = [
   { title: "Surgical complications", fields: "Neurosurgery, spine, vascular surgery, urology" },
   { title: "Medication and opioid harm", fields: "Pain medicine, clinical pharmacy, internal medicine" },
 ];
-
-const EMPTY_FORM = { name: '', lawFirm: '', email: '', phone: '', deadline: '', caseDetails: '', foundUs: '' };
-
-function InquiryForm() {
-  const [form, setForm] = useState(EMPTY_FORM);
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle');
-
-  const update = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
-    setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setStatus('sending');
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: form.name,
-          lawFirm: form.lawFirm,
-          email: form.email,
-          phone: form.phone,
-          urgentDeadline: form.deadline ? 'yes' : 'no',
-          deadlineDetails: form.deadline,
-          caseDetails: form.caseDetails,
-          foundUs: form.foundUs,
-          source: 'medical-expert-witness',
-        }),
-      });
-      if (!res.ok) throw new Error('Submission failed');
-      trackLead('medical_expert_witness');
-      setStatus('sent');
-    } catch {
-      setStatus('failed');
-    }
-  };
-
-  if (status === 'sent') {
-    return (
-      <div className="mew-form mew-sent" role="status">
-        <h3>We have your case</h3>
-        <p>Within one business day, we will reply with a named expert, a CV and a fee schedule.</p>
-      </div>
-    );
-  }
-
-  return (
-    <form className="mew-form" onSubmit={handleSubmit}>
-      <label>Your name<input name="name" autoComplete="name" value={form.name} onChange={update} required /></label>
-      <label>Law firm<input name="lawFirm" autoComplete="organization" value={form.lawFirm} onChange={update} required /></label>
-      <label>Email<input type="email" name="email" autoComplete="email" value={form.email} onChange={update} required /></label>
-      <label>Phone (optional)<input type="tel" name="phone" autoComplete="tel" value={form.phone} onChange={update} /></label>
-      <label className="full">Next deadline, if any<input name="deadline" value={form.deadline} onChange={update} /></label>
-      <label className="full">What happened, and what do you need?<textarea name="caseDetails" rows={4} value={form.caseDetails} onChange={update} required /></label>
-      <div className="full"><FoundUsField id="mew-found-us" value={form.foundUs} onChange={update} /></div>
-      {status === 'failed' && (
-        <p className="full mew-error" role="alert">
-          That did not go through. Please email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
-        </p>
-      )}
-      <div className="full">
-        <button className="btn" type="submit" disabled={status === 'sending'}>
-          {status === 'sending' ? 'Sending...' : 'Submit a case'}
-        </button>
-      </div>
-    </form>
-  );
-}
 
 /** National landing page for attorneys looking for a medical expert witness. */
 export function MedicalExpertWitnessPage() {
@@ -170,7 +98,7 @@ export function MedicalExpertWitnessPage() {
         </div></section>
 
         <section className="dark" id="inquiry"><div className="w two"><div><h2>Tell us about the case</h2><p className="lead">We work with plaintiff and defense counsel. Share the basics and any deadline, and please leave out patient names and records for now.</p></div>
-            <InquiryForm />
+            <AttorneyInquiryForm source="medical-expert-witness" />
           </div>
         </section>
       </main>
