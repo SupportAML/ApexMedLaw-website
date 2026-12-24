@@ -7,7 +7,6 @@ import { getSpecialtyName, getPhysiciansBySpecialty, type Physician } from '@/da
 import { Navigation } from '@/components/Navigation';
 import { Button } from '@/components/ui/button';
 import { CaseReviewCTA } from '@/components/CaseReviewCTA';
-import { DashLawPromo } from '@/components/DashLawPromo';
 import { SEO, BlogPostingSchema } from '@/components/SEO';
 import { FAQSchema, BreadcrumbSchema } from '@/components/SEOSchemas';
 
@@ -347,8 +346,6 @@ export function BlogPostPage() {
               </div>
             </div>
           )}
-
-          <DashLawPromo variant="card" source="apexmedlaw" placement="blog" />
         </article>
       </main>
       <CaseReviewCTA
