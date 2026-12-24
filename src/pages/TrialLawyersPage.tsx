@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { trackLead } from '@/lib/analytics';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
+import { FoundUsField } from '@/components/FoundUsField';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { SEO } from '@/components/SEO';
@@ -101,7 +102,7 @@ export function TrialLawyersPage() {
     phone: '',
     caseType: '',
     specialty: '',
-    caseDetails: '',
+    caseDetails: '', foundUs: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -152,6 +153,7 @@ export function TrialLawyersPage() {
           urgentDeadline: 'no',
           deadlineDetails: '',
           caseDetails: formData.caseDetails,
+          foundUs: formData.foundUs,
           source,
         }),
       });
@@ -160,7 +162,7 @@ export function TrialLawyersPage() {
       setSubmitted(true);
       setFormData({
         name: '', lawFirm: '', email: '', phone: '',
-        caseType: '', specialty: '', caseDetails: '',
+        caseType: '', specialty: '', caseDetails: '', foundUs: '',
       });
     } catch {
       setSubmitError(`Something went wrong. Please email us directly at ${CONTACT_EMAIL}.`);
@@ -492,6 +494,8 @@ export function TrialLawyersPage() {
                       className="w-full px-4 py-3 rounded-xl border-border focus:border-electric focus:ring-electric resize-none"
                     />
                   </div>
+
+                  <FoundUsField id="trial-found-us" value={formData.foundUs} onChange={handleChange} />
 
                   {submitError && (
                     <p className="text-sm text-red-600 bg-red-50 border border-red-200 rounded-xl px-4 py-3">

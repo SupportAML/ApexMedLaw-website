@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { CheckCircle, Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { FoundUsField } from '@/components/FoundUsField';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { trackLead } from '@/lib/analytics';
@@ -21,7 +22,7 @@ interface DivisionCaseFormProps {
  */
 export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
   const [form, setForm] = useState({
-    name: '', lawFirm: '', email: '', phone: '', caseType: '', deadline: '', caseDetails: '',
+    name: '', lawFirm: '', email: '', phone: '', caseType: '', deadline: '', caseDetails: '', foundUs: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -48,6 +49,7 @@ export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
           urgentDeadline: form.deadline ? 'yes' : 'no',
           deadlineDetails: form.deadline,
           caseDetails: form.caseDetails,
+          foundUs: form.foundUs,
           source: `division-${slug}`,
         }),
       });
@@ -134,6 +136,8 @@ export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
           className={field}
         />
       </div>
+
+      <FoundUsField id="dcf-found-us" value={form.foundUs} onChange={update} />
       {error && <p className="text-sm text-red-600">{error}</p>}
       <Button
         type="submit"

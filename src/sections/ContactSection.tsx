@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { trackLead } from '@/lib/analytics';
 import { Button } from '@/components/ui/button';
+import { FoundUsField } from '@/components/FoundUsField';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Mail, MapPin, Send, Linkedin, Twitter, CheckCircle, AlertTriangle, Shield, FileCheck, Clock } from 'lucide-react';
@@ -57,7 +58,7 @@ export function ContactSection() {
     specialty: '',
     urgentDeadline: '' as '' | 'yes' | 'no',
     deadlineDetails: '',
-    caseDetails: '',
+    caseDetails: '', foundUs: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -82,6 +83,7 @@ export function ContactSection() {
           urgentDeadline: formData.urgentDeadline,
           deadlineDetails: formData.deadlineDetails,
           caseDetails: formData.caseDetails,
+          foundUs: formData.foundUs,
         }),
       });
       if (!res.ok) throw new Error('Submission failed');
@@ -90,7 +92,7 @@ export function ContactSection() {
       setFormData({
         name: '', lawFirm: '', email: '', phone: '',
         caseType: '', specialty: '',
-        urgentDeadline: '', deadlineDetails: '', caseDetails: '',
+        urgentDeadline: '', deadlineDetails: '', caseDetails: '', foundUs: '',
       });
     } catch {
       setSubmitError(`Something went wrong. Please email us directly at ${CONTACT_EMAIL}.`);
@@ -399,6 +401,8 @@ export function ContactSection() {
                         className="w-full px-4 py-3 rounded-xl border-border focus:border-electric focus:ring-electric resize-none"
                       />
                     </div>
+
+                    <FoundUsField id="contact-found-us" value={formData.foundUs} onChange={handleSelectChange} />
 
                     {submitError && (
                       <p className="text-sm text-red-600 bg-red-50 border border-red-200 rounded-xl px-4 py-3">

@@ -1,6 +1,15 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 
 const RESEND_API_KEY = process.env.RESEND_API_KEY;
+// Keep in step with src/components/FoundUsField.tsx.
+const FOUND_US_OPTIONS = [
+  'SEAK directory',
+  'Google or another search',
+  'A colleague or another attorney',
+  'I have worked with you before',
+  'Other',
+];
+
 const TO_EMAIL = 'support@apexmedlaw.com';
 const FROM_EMAIL = 'ApexMedLaw <noreply@updates.apexmedlaw.com>';
 
@@ -18,7 +27,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     name, lawFirm, email, phone,
     caseType, specialty,
     urgentDeadline, deadlineDetails, caseDetails,
-    source,
+    source, foundUs,
   } = req.body;
 
   if (!name || !lawFirm || !email || !caseDetails || !urgentDeadline) {
@@ -30,6 +39,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Lead-source attribution (e.g. landing pages / campaigns). Backward-compatible:
   // older form submissions without a source default to "Website (direct)".
   const sourceDisplay = source || 'Website (direct)';
+  const foundUsDisplay = FOUND_US_OPTIONS.includes(foundUs) ? foundUs : 'Not answered';
 
   const urgentDisplay = urgentDeadline === 'yes'
     ? `⚠️ YES${deadlineDetails ? ` — ${deadlineDetails}` : ''}`
@@ -83,6 +93,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
             <tr>
               <td style="padding: 8px 12px; font-weight: bold; border-bottom: 1px solid #eee;">Source</td>
               <td style="padding: 8px 12px; border-bottom: 1px solid #eee;">${sourceDisplay}</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 12px; font-weight: bold; border-bottom: 1px solid #eee;">How They Found Us</td>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #eee;">${foundUsDisplay}</td>
             </tr>
             <tr>
               <td style="padding: 8px 12px; font-weight: bold; vertical-align: top;">Case Details</td>
