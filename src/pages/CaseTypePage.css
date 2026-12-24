@@ -1,4 +1,4 @@
-/* Additions to MedicalExpertWitnessPage.css for the missed stroke page. */
+/* Additions to MedicalExpertWitnessPage.css for the case type pages. */
 .mew .faces.four {
   grid-template-columns: repeat(2, 1fr);
   justify-self: end;

@@ -7,7 +7,8 @@ import { RegistryPage } from '@/pages/RegistryPage';
 import { PhysicianProfilePage } from '@/pages/PhysicianProfilePage';
 import { TrialLawyersPage } from '@/pages/TrialLawyersPage';
 import { MedicalExpertWitnessPage } from '@/pages/MedicalExpertWitnessPage';
-import { MissedStrokePage } from '@/pages/MissedStrokePage';
+import { CaseTypePage } from '@/pages/CaseTypePage';
+import { CASE_TYPES } from '@/data/caseTypes';
 import { PrivacyPage, TermsPage } from '@/pages/LegalPage';
 import { Footer } from '@/components/Footer';
 import './App.css';
@@ -22,7 +23,9 @@ export function AppRoutes() {
         <Route path="/blog/:slug" element={<BlogPostPage />} />
         <Route path="/trial-lawyers" element={<TrialLawyersPage />} />
         <Route path="/medical-expert-witness" element={<MedicalExpertWitnessPage />} />
-        <Route path="/missed-stroke-expert-witness" element={<MissedStrokePage />} />
+        {CASE_TYPES.map((caseType) => (
+          <Route key={caseType.slug} path={`/${caseType.slug}`} element={<CaseTypePage caseType={caseType} />} />
+        ))}
         <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/terms" element={<TermsPage />} />
         <Route path="/experts" element={<RegistryPage />} />

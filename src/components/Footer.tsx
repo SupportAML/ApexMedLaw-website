@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail } from 'lucide-react';
 import { SPECIALTIES } from '@/data/physicians';
+import { CASE_TYPES } from '@/data/caseTypes';
 
 const divisions = SPECIALTIES.map((s) => ({ name: s.name, slug: s.slug }));
 
@@ -10,6 +11,11 @@ const quickLinks = [
   { name: 'Our Team', href: '/#team' },
   { name: 'Blog', href: '/blog' },
   { name: 'Contact', href: '/#contact' },
+];
+
+const caseTypes = [
+  { name: 'Any Medical Case', path: '/medical-expert-witness' },
+  ...CASE_TYPES.map((c) => ({ name: c.name, path: `/${c.slug}` })),
 ];
 
 export function Footer() {
@@ -61,6 +67,18 @@ export function Footer() {
                   >
                     {link.name}
                   </a>
+                </li>
+              ))}
+            </ul>
+            <h4 className="font-display font-semibold text-sm uppercase tracking-widest text-white/40 mt-10 mb-4">
+              Case Types
+            </h4>
+            <ul className="space-y-2.5">
+              {caseTypes.map((type) => (
+                <li key={type.path}>
+                  <Link to={type.path} className="text-white/70 hover:text-white text-sm transition-colors">
+                    {type.name}
+                  </Link>
                 </li>
               ))}
             </ul>
