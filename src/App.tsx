@@ -6,6 +6,7 @@ import { BlogPostPage } from '@/pages/BlogPostPage';
 import { RegistryPage } from '@/pages/RegistryPage';
 import { PhysicianProfilePage } from '@/pages/PhysicianProfilePage';
 import { TrialLawyersPage } from '@/pages/TrialLawyersPage';
+import { MedicalExpertWitnessPage } from '@/pages/MedicalExpertWitnessPage';
 import { PrivacyPage, TermsPage } from '@/pages/LegalPage';
 import { Footer } from '@/components/Footer';
 import './App.css';
@@ -19,6 +20,7 @@ export function AppRoutes() {
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
         <Route path="/trial-lawyers" element={<TrialLawyersPage />} />
+        <Route path="/medical-expert-witness" element={<MedicalExpertWitnessPage />} />
         <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/terms" element={<TermsPage />} />
         <Route path="/experts" element={<RegistryPage />} />
