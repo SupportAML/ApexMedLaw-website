@@ -56,6 +56,41 @@ export function DivisionSchema({
   );
 }
 
+/** JSON-LD for a national landing page, such as a case type (Service + breadcrumb). */
+export function LandingPageSchema({
+  name,
+  description,
+  path,
+}: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name,
+    description,
+    url: `${BASE_URL}${path}`,
+    serviceType: 'Medical expert witness services',
+    areaServed: 'US',
+    provider: {
+      '@type': 'ProfessionalService',
+      name: 'ApexMedLaw',
+      url: BASE_URL,
+    },
+  };
+
+  return (
+    <>
+      <Helmet>
+        <script type="application/ld+json">{JSON.stringify(schema)}</script>
+      </Helmet>
+      <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name, url: path }]} />
+    </>
+  );
+}
+
 /** JSON-LD for a physician profile page (Physician). */
 export function PhysicianSchema({
   name,

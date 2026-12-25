@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SEO } from '@/components/SEO';
+import { LandingPageSchema } from '@/components/SEOSchemas';
 import { AttorneyInquiryForm } from '@/components/AttorneyInquiryForm';
 import type { CaseType } from '@/data/caseTypes';
 import './MedicalExpertWitnessPage.css';
@@ -11,6 +12,11 @@ export function CaseTypePage({ caseType }: { caseType: CaseType }) {
     <div className="mew">
       <SEO
         title={caseType.title}
+        description={caseType.description}
+        path={`/${caseType.slug}`}
+      />
+      <LandingPageSchema
+        name={caseType.title}
         description={caseType.description}
         path={`/${caseType.slug}`}
       />
