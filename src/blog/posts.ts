@@ -9695,6 +9695,90 @@ ApexMedLaw's experts are practicing and recently practicing physicians across ne
       },
     ],
   },
+  {
+    slug: 'rule-706-court-appointed-medical-expert-witness',
+    title: 'Rule 706 Court-Appointed Medical Experts: What to Expect',
+    metaDescription: 'A practical guide for attorneys on Federal Rule of Evidence 706 court-appointed medical experts: when judges invoke it, how it affects strategy, and how to respond.',
+    date: '2026-12-25',
+    author: 'AML Editorial',
+    keywords: [
+      'Rule 706 expert witness',
+      'court-appointed medical expert',
+      'neutral expert witness',
+      'FRE 706',
+      'expert witness strategy',
+      'medical malpractice litigation',
+    ],
+    content: `Most attorneys spend their careers vetting, retaining, and preparing their own medical experts without ever encountering Federal Rule of Evidence 706. That changes the moment a judge raises the possibility of appointing a neutral expert of the court's own choosing. Understanding what Rule 706 does, when courts invoke it, and how it reshapes case strategy matters even for attorneys who never expect to use it directly.
+
+## What Rule 706 Actually Does
+
+Rule 706 gives a federal judge authority to appoint an expert witness of the court's own selection, independent of either party. The rule permits the court to:
+
+- **Select the expert** either from a list the parties submit jointly or from the court's own research
+- **Set compensation** and apportion it between the parties or tax it as costs
+- **Direct the expert to report findings** to the court and both parties
+- **Permit either party to depose the expert**
+- **Allow the expert to be called to testify by the court or by any party**, and to be cross-examined by every party, including the one that called the expert
+
+The mechanism exists for one reason: judges sometimes conclude that competing retained experts, each advocating a position consistent with the side that is paying them, are not giving the factfinder an unbiased read on a genuinely contested medical question.
+
+## When Judges Actually Reach for It
+
+**Highly technical causation disputes.** When two qualified, credentialed experts reach opposite conclusions on a narrow scientific question and the court cannot tell whether the disagreement reflects a real scientific dispute or advocacy, a neutral expert can help the court perform its own Daubert gatekeeping function, not just resolve the ultimate issue for the jury.
+
+**Multidistrict and mass tort litigation.** Where dozens of cases turn on the same general causation question, courts sometimes appoint a single neutral expert or panel to address issues common across the consolidated docket, reducing duplicative expert discovery.
+
+**Perceived experts shopping.** If a judge senses that both sides' experts are outcome-driven rather than genuinely helping the factfinder, an appointment under Rule 706 signals the court wants an independent voice in the record.
+
+**Complex medical mechanisms jurors struggle to follow.** Cases involving multifactorial causation, rare conditions, or disputed standard-of-care questions across sub-specialties sometimes prompt a court to seek its own explanatory witness rather than rely entirely on dueling partisan testimony.
+
+## Why a Court-Appointed Expert Changes the Calculus
+
+**Credibility weight.** Jurors who learn a witness was selected by the judge, not retained by either side, often treat that testimony as more trustworthy than either party's own expert. Attorneys on both sides need to prepare for that asymmetry well before trial, not react to it mid-case.
+
+**It does not eliminate your own expert.** A Rule 706 appointment supplements the adversarial process; it does not replace it. Each side retains the right to call its own expert, cross-examine the court's expert, and argue that the neutral opinion does not resolve every disputed issue, particularly on matters of professional judgment rather than objective fact.
+
+**Cross-examination becomes critical.** Because the court-appointed expert did not arrive through either side's selection process, standard voir dire and bias cross-examination tools apply differently. Attorneys should examine the expert's methodology and any limitations in the record provided, not attack credentials or compensation the way they might with a retained expert.
+
+**Cost allocation can surprise clients.** Compensation for the court's expert is typically split between the parties regardless of case outcome, which can be an unwelcome development for a client already managing expert costs on both the retained and rebuttal side.
+
+## How to Respond If a Judge Raises Rule 706
+
+**Brief the issue early and substantively.** Courts generally solicit input before appointing an expert. Use that window to argue, where appropriate, that existing retained experts already give the jury what it needs, or alternatively to propose qualified candidates and a defined scope of inquiry that protects your client's position.
+
+**Scope the appointment narrowly.** If an appointment appears inevitable, push for the order to define a precise question the neutral expert will address rather than an open-ended review of the entire case. A narrowly scoped appointment limits the risk that the court's expert strays into territory better left to the adversarial process.
+
+**Prepare your own expert to engage with the neutral opinion.** Once the court-appointed expert's report issues, your retained expert should be ready to address points of agreement and disagreement directly, rather than simply restating an original opinion as though the neutral report did not exist.
+
+## Why ApexMedLaw Supports Attorneys Through Rule 706 Scenarios
+
+ApexMedLaw's physician experts regularly work alongside litigation counsel to anticipate how a court-appointed expert's findings might intersect with a case's existing medical record. Whether that means helping counsel brief the appointment question, preparing a retained expert to respond credibly to a neutral report, or identifying where a court's selected expert may have overreached beyond the scoped question, our experts bring the same board-certified clinical rigor to these less common procedural moments as they do to standard retained engagements.
+
+*This article is provided for informational purposes only and does not constitute legal advice. Attorneys should consult the applicable rules of evidence and civil procedure in their jurisdiction.*`,
+    faqs: [
+      {
+        question: 'Can either party object to a Rule 706 appointment?',
+        answer: 'Yes. Courts generally invite briefing before appointing a neutral expert, and a party can argue the existing retained experts already give the jury adequate guidance. Judges still hold broad discretion under the rule, and objections rarely succeed once a judge has signaled genuine confusion about the medical issues.',
+      },
+      {
+        question: 'Does a court-appointed expert replace each side\'s own retained expert?',
+        answer: 'No. A Rule 706 expert supplements rather than substitutes for retained experts. Both sides may still call their own witnesses, cross-examine the neutral expert, and argue the neutral expert\'s opinion is not dispositive on contested medical issues.',
+      },
+      {
+        question: 'Who pays for a court-appointed expert under Rule 706?',
+        answer: 'The rule allows the court to apportion the expert\'s compensation between the parties, consistent with any applicable fee-shifting rule, or to tax it as costs. In practice judges often split the fee evenly unless a statute or circumstances suggest otherwise.',
+      },
+      {
+        question: 'Can the jury learn that an expert was appointed by the court rather than retained by a party?',
+        answer: 'Yes, and this is precisely why Rule 706 appointments carry outsized weight. The rule permits disclosure of the court\'s role to the jury, and jurors often give added credibility to a witness they understand to be neutral rather than aligned with either side.',
+      },
+      {
+        question: 'How common are Rule 706 appointments in medical malpractice cases?',
+        answer: 'They remain rare. Most judges prefer to let the adversarial process and cross-examination sort out competing medical opinions. Appointments are more likely in cases with highly technical causation disputes, multidistrict litigation, or when the court perceives both sides\' experts as result-oriented rather than genuinely helpful.',
+      },
+    ],
+  },
 ];
 
 /**
