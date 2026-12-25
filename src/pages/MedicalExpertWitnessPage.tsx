@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { SEO } from '@/components/SEO';
+import { LandingPageSchema } from '@/components/SEOSchemas';
 import { AttorneyInquiryForm } from '@/components/AttorneyInquiryForm';
 import { physicians } from '@/data/physicians';
 import './MedicalExpertWitnessPage.css';
@@ -35,15 +36,18 @@ const CASES = [
   { title: "Medication and opioid harm", fields: "Pain medicine, clinical pharmacy, internal medicine" },
 ];
 
+const PAGE = {
+  title: 'Medical Expert Witnesses for Attorneys',
+  description: 'A national physician group for malpractice and injury cases. Get a named expert in the right specialty, a CV and a fee schedule within one business day.',
+  path: '/medical-expert-witness',
+};
+
 /** National landing page for attorneys looking for a medical expert witness. */
 export function MedicalExpertWitnessPage() {
   return (
     <div className="mew">
-      <SEO
-        title="Medical Expert Witnesses for Attorneys"
-        description="A national physician group for malpractice and injury cases. Get a named expert in the right specialty, a CV and a fee schedule within one business day."
-        path="/medical-expert-witness"
-      />
+      <SEO {...PAGE} />
+      <LandingPageSchema name={PAGE.title} description={PAGE.description} path={PAGE.path} />
       <nav className="w">
         <Link to="/" aria-label="ApexMedLaw home"><img src="/logo.png" alt="ApexMedLaw" /></Link>
         <a className="btn" href="#inquiry">Submit a case</a>
