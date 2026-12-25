@@ -34,6 +34,7 @@ const entries: Entry[] = [
   { loc: `${BASE}/missed-stroke-expert-witness`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
   { loc: `${BASE}/brain-injury-expert-witness`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
   { loc: `${BASE}/spine-injury-expert-witness`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
+  { loc: `${BASE}/nerve-injury-expert-witness`, lastmod: TODAY, changefreq: 'monthly', priority: '0.8' },
   { loc: `${BASE}/privacy`, lastmod: TODAY, changefreq: 'yearly', priority: '0.2' },
   { loc: `${BASE}/terms`,   lastmod: TODAY, changefreq: 'yearly', priority: '0.2' },
 ];
