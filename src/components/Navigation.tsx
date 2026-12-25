@@ -1,16 +1,14 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, useLocation, Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 const navLinks = [
-  { label: 'Team', href: '#team' },
-  { label: 'Specialties', href: '#divisions' },
-  { label: 'Services', href: '#services' },
-  { label: 'Our Experts', href: '/experts', isRoute: true },
+  { label: 'Our experts', href: '/experts', isRoute: true },
+  { label: 'Specialties', href: '#divisions', wideOnly: true },
+  { label: 'Services', href: '#services', wideOnly: true },
+  { label: 'Team', href: '#team', wideOnly: true },
   { label: 'Blog', href: '/blog', isRoute: true },
-  { label: 'Contact', href: '#contact' },
 ];
 
 export function Navigation() {
@@ -97,7 +95,7 @@ export function Navigation() {
                     <Link
                       key={link.label}
                       to={link.href}
-                      className="text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap"
+                      className={`${'wideOnly' in link ? 'hidden sm:block ' : ''}text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap`}
                     >
                       {link.label}
                       <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
@@ -106,7 +104,7 @@ export function Navigation() {
                     <button
                       key={link.label}
                       onClick={() => scrollToSection(link.href)}
-                      className="text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap"
+                      className={`${'wideOnly' in link ? 'hidden sm:block ' : ''}text-xs sm:text-sm font-medium text-foreground/80 hover:text-electric transition-colors relative group whitespace-nowrap`}
                     >
                       {link.label}
                       <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-electric transition-all duration-300 group-hover:w-full" />
@@ -115,12 +113,13 @@ export function Navigation() {
                 )}
               </div>
               <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-              <Button
+              <button
+                type="button"
                 onClick={() => scrollToSection('#contact')}
-                className="bg-electric hover:bg-electric/90 text-white font-medium px-3 py-1.5 sm:px-5 sm:py-2 text-xs sm:text-sm rounded-full transition-transform hover:-translate-y-0.5"
+                className="text-xs sm:text-sm font-semibold text-electric hover:underline whitespace-nowrap"
               >
                 Request a consult
-              </Button>
+              </button>
               </div>
             </div>
           </div>
