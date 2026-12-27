@@ -9854,6 +9854,70 @@ ApexMedLaw's critical care and pain medicine experts regularly review serotonin 
       },
     ],
   },
+  {
+    slug: 'normal-pressure-hydrocephalus-misdiagnosis-expert-witness',
+    title: 'Normal Pressure Hydrocephalus Misdiagnosis: A Neurology Litigation Guide',
+    metaDescription: 'A reversible cause of gait decline and cognitive loss is routinely written off as dementia or normal aging. Here is how attorneys build the misdiagnosis case.',
+    date: '2026-12-27',
+    author: 'AML Editorial',
+    keywords: [
+      'normal pressure hydrocephalus misdiagnosis',
+      'NPH medical malpractice',
+      'neurology expert witness',
+      'gait disturbance misdiagnosis',
+      'dementia misdiagnosis lawsuit',
+      'shunt surgery delay malpractice',
+    ],
+    content: `Normal pressure hydrocephalus sits in an unusual place in neurology: it is one of the few causes of progressive gait and cognitive decline that is substantially reversible, and it is also one of the most consistently missed. The classic presentation, a widening gait, slowing cognition, and new urinary incontinence in a patient past 65, looks on the surface like ordinary aging, early dementia, or Parkinson's disease. That resemblance is precisely why NPH litigation keeps showing up in neurology dockets: the diagnosis was available on the chart, often on imaging already obtained for another reason, and nobody acted on it.
+
+## Why the Diagnosis Gets Missed
+
+**NPH rarely announces itself.** Patients do not present in crisis. They present at a follow-up visit with a slightly wider-based gait than six months earlier, a family member who mentions "she's just not as sharp," and maybe a new habit of rushing to the bathroom. None of that triggers an emergency workup. It triggers, at most, a medication review or a referral to physical therapy.
+
+The imaging problem compounds this. A patient worked up for falls, headaches, or a separate neurologic complaint may already have a head CT or MRI on file showing ventriculomegaly. If the radiology report characterizes it as "age-related atrophy" or "prominent ventricles, clinically correlate," and the ordering physician does not independently measure the Evans' index or look for a disproportionately enlarged subarachnoid space, the finding gets filed away rather than acted on. The chart then shows the objective evidence was present well before any referral to neurology or neurosurgery occurred.
+
+**The triad is nonspecific by design.** Gait disturbance, cognitive decline, and incontinence each have a dozen more common explanations in an elderly population: osteoarthritis, peripheral neuropathy, early Alzheimer's, benign prostatic hyperplasia, polypharmacy. A clinician who reasonably pursues those more common explanations first is not negligent. The claim arises when the workup stalls there, when imaging already suggesting NPH is not revisited, or when a documented trial of large-volume lumbar puncture that produced gait improvement was never followed by a neurosurgical referral for shunting.
+
+## Building the Case: What the Record Needs to Show
+
+**Start with what the imaging actually showed, not what the report concluded.** Evans' index above 0.3, an enlarged temporal horn, and the DESH pattern (disproportionately enlarged subarachnoid space hydrocephalus) on MRI are the objective markers radiologists and neurologists use to flag NPH as distinct from age-related atrophy. A retained neuroradiology expert measuring these values retrospectively on imaging that was available at the time of the alleged negligence is often the single most persuasive exhibit in the case.
+
+**Establish the symptom timeline independently of the chart's framing.** Family members, home health aides, and prior employers frequently have a clearer record of when gait and cognitive changes actually began than the medical record does, because the medical record only captures what was volunteered and charted at each visit. Deposition testimony from lay witnesses often moves the onset date earlier than the chart suggests, which matters directly for the causation analysis below.
+
+**Document whether a lumbar puncture or drain trial was performed, and what it showed.** A large-volume tap or extended lumbar drain trial is the standard diagnostic and prognostic test for shunt-responsive NPH. If one was performed and showed meaningful gait improvement, and no referral for shunting followed, that is close to a direct line between the missed step and the outcome. If no trial was ever offered despite a compatible presentation and imaging, the expert's job is to establish that the standard of care required offering it.
+
+**Address surgical candidacy and the reversibility window head-on.** Defense counsel will argue that even a timely diagnosis would not have changed the outcome, because some NPH patients do not respond to shunting and some had co-existing dementia that would have progressed regardless. The plaintiff's expert needs to speak specifically to this patient: was there a positive tap test or drain trial, was there no competing neurodegenerative process severe enough to explain the full clinical picture, and does the literature on symptom-duration-to-outcome support meaningful improvement had surgery occurred within the delay window rather than after it.
+
+## Why ApexMedLaw Supports This Kind of Case
+
+NPH litigation lives or dies on the interaction between neuroradiology findings, neurosurgical judgment about surgical candidacy, and the published outcomes literature tying symptom duration to post-shunt improvement. Getting all three into one coherent causation narrative, rather than three disconnected opinions, is what separates a case that settles from one that survives summary judgment.
+
+ApexMedLaw connects attorneys with board-certified neurologists and neurosurgeons who have direct clinical experience diagnosing and managing NPH, understand how to read the imaging markers that distinguish it from ordinary atrophy, and can speak credibly to both standard-of-care and causation in a single, well-supported report. We vet every expert for subject-matter depth and courtroom readiness before any attorney engagement, so the report an attorney receives is built to withstand a Daubert challenge from day one.
+
+*This article is for informational purposes only and does not constitute legal or medical advice. Attorneys should consult with qualified medical experts for case-specific evaluation.*`,
+    faqs: [
+      {
+        question: 'What is normal pressure hydrocephalus and why is it missed so often?',
+        answer: 'NPH is a buildup of cerebrospinal fluid that enlarges the brain\'s ventricles without raising intracranial pressure in the way clinicians expect, producing a classic triad of gait disturbance, cognitive decline, and urinary incontinence. Because that triad overlaps heavily with Parkinson\'s disease and Alzheimer\'s dementia, and because NPH mostly affects patients over 65 who are already assumed to be declining, it is frequently attributed to normal aging rather than worked up as a distinct, treatable condition.',
+      },
+      {
+        question: 'Why does the timing of an NPH diagnosis matter in a malpractice case?',
+        answer: 'NPH is one of the few causes of cognitive decline that can be substantially reversed with a ventriculoperitoneal shunt, but outcomes correlate strongly with how long symptoms have been present before surgery. A delay of a year or more lets gait and cognitive deficits become fixed rather than reversible, so a late diagnosis does not just delay treatment, it can convert a treatable condition into a permanent one.',
+      },
+      {
+        question: 'What imaging and testing findings typically support an NPH misdiagnosis claim?',
+        answer: 'Brain imaging showing ventriculomegaly disproportionate to sulcal atrophy (Evans\' index above 0.3), a disproportionately enlarged subarachnoid space (DESH pattern on MRI), and a positive large-volume lumbar puncture or extended lumbar drain trial showing gait improvement are the standard objective markers. A record showing these findings were present on imaging that a radiologist or treating physician reviewed, without triggering a neurology or neurosurgery referral, is often the strongest evidence of a missed diagnosis.',
+      },
+      {
+        question: 'How is causation different in an NPH case compared to other failure-to-diagnose claims?',
+        answer: 'Causation requires showing not just that the condition existed and went undiagnosed, but that the patient was still a surgical candidate during the delay window and would likely have had measurable improvement in gait, cognition, or continence had the shunt been placed earlier. This typically draws on the published literature correlating symptom duration with post-shunt outcomes, which is why the testifying expert\'s familiarity with that literature matters more here than in many other neurology cases.',
+      },
+      {
+        question: 'What specialties are typically involved as experts in an NPH litigation matter?',
+        answer: 'Cases usually need a neurologist or neurosurgeon to address diagnosis, workup, and surgical candidacy, and often a radiologist to address what the imaging showed and when. In cases where a geriatrician or primary care physician first evaluated the patient, their specialty may also need representation to establish what a reasonably prudent provider in that same field would have recognized and referred out.',
+      },
+    ],
+  },
 ];
 
 /**
