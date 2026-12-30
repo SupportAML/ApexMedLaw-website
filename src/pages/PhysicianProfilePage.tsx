@@ -16,6 +16,7 @@ import {
   Clock,
   Mail,
   Calendar,
+  FileText,
 } from 'lucide-react';
 import { getPhysicianBySlug, getSpecialtyName, type Physician } from '@/data/physicians';
 import { getPostsByDivision, type BlogPostMeta as BlogPost } from '@/blog/meta';
@@ -127,6 +128,16 @@ export function PhysicianProfilePage() {
                       {physician.location}
                     </span>
                   </div>
+                  {physician.cv && (
+                    <a
+                      href={physician.cv}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 mb-4 rounded-full bg-electric text-navy font-medium text-sm px-5 py-2.5 hover:opacity-90 transition-opacity"
+                    >
+                      <FileText size={16} /> View CV (PDF)
+                    </a>
+                  )}
                   <div className="flex flex-wrap gap-2">
                     {physician.categories.map((cat) => {
                       const name = getSpecialtyName(cat);

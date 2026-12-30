@@ -10,6 +10,8 @@ export interface Physician {
   location: string;
   categories: string[];
   featured?: boolean;
+  /** Public CV in /public/cv. Add only with the doctor's own OK, after contact details are removed. */
+  cv?: string;
 }
 
 export const SPECIALTIES = [
@@ -66,6 +68,7 @@ export const physicians: Physician[] = [
     role: 'Neurologist',
     title: 'CEO & Co-founder',
     photo: '/team_kapuria.png',
+    cv: '/cv/abhi-kapuria-cv.pdf',
     bio: `Dr. Kapuria is a double board-certified neurologist in general neurology and clinical neurophysiology/epilepsy. He completed his residency and fellowship training at Duke University after completing medical school at Emory. His bachelor's degree is in Cognitive Neuroscience from Washington University in St. Louis.
 
 He is uniquely qualified to provide expert witness testimony and consultations on a wide range of neurological disorders with research on topics related to epilepsy and neurophysiology in peer-reviewed journals. He is also currently a director for graduate medical education and physician development.
