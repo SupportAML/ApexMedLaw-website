@@ -129,6 +129,7 @@ Dr. Newmark received his MD from Temple University (Katz) School of Medicine, co
     role: 'Neuroradiologist',
     title: 'Ancillary Physician Partner',
     photo: '/team_weinstein.png',
+    cv: '/cv/gene-weinstein-cv.pdf',
     bio: `Dr. Weinstein is a double-board certified radiologist in diagnostic radiology and neuroradiology. He obtained a bachelor's degree with honors in neurobiology and behavior from Cornell University and his medical degree from Tufts University. He completed his diagnostic radiology training at Tufts Medical Center, where he served as chief resident, and his neuroradiology fellowship at Massachusetts General Hospital/Harvard Medical School. He is currently a neuroradiologist at Mass General Brigham in Boston, with expertise in stroke, hemorrhage, traumatic injury, cancer, and degenerative spine conditions.`,
     credentials: ['MGH/Harvard Fellowship', 'Double Board Certified', 'Tufts Chief Resident'],
     location: 'Massachusetts',
@@ -153,6 +154,7 @@ Dr. Newmark received his MD from Temple University (Katz) School of Medicine, co
     role: 'Anesthesiology and Pain Medicine',
     title: 'Ancillary Physician Partner',
     photo: '/team_ramesh.png',
+    cv: '/cv/arjun-ramesh-cv.pdf',
     bio: `Dr. Ramesh is a board-certified physician specializing in anesthesiology and pain medicine. He trained at Rush University Medical Center in Chicago for anesthesiology and completed his pain medicine fellowship at the Cleveland Clinic in Ohio. His education began at the University of Virginia for both medical school and undergraduate studies. He offers expert witness testimony and consultation in anesthesiology and pain medicine and has authored several papers in peer-reviewed journals and book chapters.`,
     credentials: ['Cleveland Clinic Fellowship', 'Rush University Residency', 'UVA Medical School'],
     location: 'Illinois',
@@ -356,15 +358,16 @@ Dr. Philips earned his M.D. from the University of Pittsburgh School of Medicine
   {
     id: '25',
     slug: 'casey-jeffries',
-    name: 'Casey F. Jeffries, MD',
+    name: 'Casey F. Jeffreys, MD',
     role: 'Neurologist / Multiple Sclerosis and Neuroimmunology Specialist',
     title: 'Ancillary Physician Partner',
     photo: '/team_jeffries.png',
-    bio: `Dr. Casey Jeffries is a board-certified adult neurologist with fellowship training in Multiple Sclerosis and Neuroimmunology from Duke University Health System. She specializes in the management of patients with multiple sclerosis and other immune-mediated neurologic conditions.
+    cv: '/cv/casey-jeffries-cv.pdf',
+    bio: `Dr. Casey Jeffreys is a board-certified adult neurologist with fellowship training in Multiple Sclerosis and Neuroimmunology from Duke University Health System. She specializes in the management of patients with multiple sclerosis and other immune-mediated neurologic conditions.
 
 She currently practices at Raleigh Neurology Associates, P.A., one of the largest private neurology practices in North Carolina, where she serves as a Physician Owner and EHR Director, advising the Practice Operations Workgroup on workflow efficiency and EHR optimization.
 
-Dr. Jeffries also serves as Principal Investigator and sub-investigator at Velocity Clinical Research, leading multiple Phase II and Phase III clinical trials investigating new treatments for multiple sclerosis.
+Dr. Jeffreys also serves as Principal Investigator and sub-investigator at Velocity Clinical Research, leading multiple Phase II and Phase III clinical trials investigating new treatments for multiple sclerosis.
 
 She completed her neurology residency, internal medicine internship, and MS/Neuroimmunology fellowship at Duke University Health System. She earned her medical degree from the University of North Carolina School of Medicine and her B.S. Cum Laude with Honors in Neural Science from New York University College of Arts and Science.`,
     credentials: [
@@ -446,6 +449,7 @@ Dr. Mallya serves as a Medical Expert Reviewer for the South Carolina Board of M
     role: 'Physical Medicine & Rehabilitation / Interventional Spine & Pain',
     title: 'Ancillary Physician Partner',
     photo: '/team_mehta.png',
+    cv: '/cv/sudeep-mehta-cv.pdf',
     bio: `Dr. Sudeep Mehta is a physiatrist specializing in Physical Medicine & Rehabilitation, interventional spine care, electrodiagnostic medicine, and musculoskeletal & pain management. He currently practices electrodiagnostic and musculoskeletal medicine at EmergeOrtho in Greensboro, North Carolina, and serves as Medical Director of Inpatient Rehabilitation Services at Encompass Health Rehabilitation in Winston-Salem.
 
 He completed his residency in Physical Medicine & Rehabilitation at East Carolina University and Vidant Medical Center, where he served as Administrative Chief Resident, followed by advanced training in interventional spine and musculoskeletal medicine at the Medical University of South Carolina. Dr. Mehta currently serves as President of the North Carolina Society of PM&R and was named Encompass Health's Medical Director of the Region for the Mid-Atlantic in 2025.
@@ -567,6 +571,7 @@ Dr. Shah has presented case reports and research at national conferences of the 
     role: 'Internal Medicine',
     title: 'Ancillary Physician Partner',
     photo: '/team_shahdeen_alam.png',
+    cv: '/cv/shahdeen-alam-cv.pdf',
     bio: `Dr. Shahdeen S. Alam is a board-certified internal medicine physician practicing in Birmingham, Alabama. Since 2021 he has practiced concurrently as a hospitalist at Grandview Medical Center and Cullman Regional Medical Center, managing adult inpatient admissions, cross-coverage, and discharge planning, alongside an outpatient internal medicine practice in chronic disease management. Since 2025 he has served as Hospice Medical Director for ExpectCare Hospice, leading physician oversight of interdisciplinary teams, certification review, and care planning. He is the founder of Alam Pinnacle Health Services in Cullman, Alabama.
 
 Dr. Alam completed his internal medicine residency at Brookwood Baptist Health in Birmingham, where he served as Administrative Chief Resident, and earned his DO and MBA (magna cum laude) from Lincoln Memorial University. He received the Arnold P. Gold Foundation Humanism and Excellence in Teaching Award in 2020. His medical-legal work centers on hospital medicine standard of care, medical necessity, documentation and care transitions, and hospice and end-of-life care.`,
@@ -602,6 +607,7 @@ Dr. Shah is available for medical records review and expert opinions in general 
     role: 'Internal Medicine',
     title: 'Ancillary Physician Partner',
     photo: '/team_dalia_saha.png',
+    cv: '/cv/dalia-saha-cv.pdf',
     bio: `Dr. Dalia Saha is a board-certified internal medicine physician and hospitalist practicing in the Washington, DC/Maryland region. Since 2018 she has served as a hospitalist at St. Agnes Hospital in Baltimore, with prior hospitalist and nocturnist roles at Anne Arundel Medical Center, Johnston Memorial Hospital, and Sibley Memorial Hospital/Johns Hopkins, providing inpatient care, consultation, and resident and medical student instruction across general medicine, chronic disease management, and inpatient emergency procedures. She has held a Hospice Medical Director Certification since 2024 and brings extensive experience in hospice, palliative, and pain management care and regulatory compliance.
 
 Dr. Saha also has over a decade of experience in chart auditing, peer review, and medical-legal consulting. Since 2013 she has served as a Medical Consultant for Maximus Federal Consulting, performing independent case file review and arbitration for Medicare and Medicaid appeals, including Medicare Part D and Part B determinations, VAMC mediation, and California Medical Appeals insurance casework. She is President of ARAV Enterprises, PLLC, overseeing remote medical services, licensing, and medical writing for a nationwide group of physicians.
