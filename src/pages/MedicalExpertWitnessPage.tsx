@@ -90,6 +90,11 @@ export function MedicalExpertWitnessPage() {
         <div><h3>A straight answer</h3><p>The strengths and the weak points, including when the records do not support the case.</p></div></div>
         </div></section>
 
+        <section className="pale"><div className="w"><h2>An example of our work</h2><p><em>Anonymized. Identifying details are left out.</em></p><div className="g3">
+          <div><h3>The question</h3><p>A person with a long-standing seizure disorder was injured after a seizure at work. Had the demands of the job made the condition worse and led to the injury?</p></div>
+          <div><h3>What our neurologist found</h3><p>The injury itself was real and documented. The history did not show that seizures became more frequent as the workload grew, so the records did not support the job as the cause.</p></div>
+          <div><h3>Where it ended</h3><p>The written opinion separated the fact of the injury from its cause. The matter resolved before testimony was needed.</p></div>
+        </div></div></section>
         <section><div className="w"><h2>Who reviews what</h2>{CASES.map((c) => (
             <div className="row" key={c.title}><h3>{c.title}</h3><p>{c.fields}</p></div>
           ))}
