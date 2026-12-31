@@ -74,6 +74,9 @@ export function AttorneyInquiryForm({ source }: AttorneyInquiryFormProps) {
         <button className="btn" type="submit" disabled={status === 'sending'}>
           {status === 'sending' ? 'Sending...' : 'Submit a case'}
         </button>
+        <p style={{ fontSize: '0.875rem', opacity: 0.8, marginTop: '0.5rem' }}>
+          We reply within one business day with expert availability, CV and fee schedule.
+        </p>
       </div>
     </form>
   );
