@@ -26,7 +26,7 @@ function rememberAdClick(): void {
     const q = new URLSearchParams(window.location.search);
     const parts = ['utm_source', 'utm_campaign', 'utm_term', 'gclid', 'gbraid', 'wbraid']
       .filter((k) => q.get(k))
-      .map((k) => `${k}=${q.get(k)!.slice(0, 200)}`);
+      .map((k) => `${k}=${q.get(k)!.slice(0, 200).replace(/[\s;]+/g, '+')}`);
     if (!parts.length) return;
     const value = [`date=${new Date().toISOString().slice(0, 10)}`, `page=${window.location.pathname}`, ...parts].join('; ');
     window.localStorage.setItem(AD_CLICK_KEY, JSON.stringify({ at: Date.now(), value }));
