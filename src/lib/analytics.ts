@@ -17,7 +17,36 @@ declare global {
   }
 }
 
+const AD_CLICK_KEY = 'aml_ad_click';
+const AD_CLICK_DAYS = 90;
+
+/** Remember which ad brought this visitor, so an inquiry sent later still says so. */
+function rememberAdClick(): void {
+  try {
+    const q = new URLSearchParams(window.location.search);
+    const parts = ['utm_source', 'utm_campaign', 'utm_term', 'gclid', 'gbraid', 'wbraid']
+      .filter((k) => q.get(k))
+      .map((k) => `${k}=${q.get(k)!.slice(0, 200)}`);
+    if (!parts.length) return;
+    const value = [`date=${new Date().toISOString().slice(0, 10)}`, `page=${window.location.pathname}`, ...parts].join('; ');
+    window.localStorage.setItem(AD_CLICK_KEY, JSON.stringify({ at: Date.now(), value }));
+  } catch {
+    // Storage can be blocked; the inquiry still sends.
+  }
+}
+
+/** The ad click to send with an inquiry, or '' when there was none in the last 90 days. */
+export function adClick(): string {
+  try {
+    const saved = JSON.parse(window.localStorage.getItem(AD_CLICK_KEY) || 'null');
+    return saved && Date.now() - saved.at < AD_CLICK_DAYS * 86400000 ? saved.value : '';
+  } catch {
+    return '';
+  }
+}
+
 export function initAnalytics(): void {
+  if (typeof window !== 'undefined') rememberAdClick();
   if (typeof window === 'undefined' || !GA_ID || window.gtag) return;
   const script = document.createElement('script');
   script.async = true;

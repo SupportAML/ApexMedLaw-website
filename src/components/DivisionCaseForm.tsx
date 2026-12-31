@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { FoundUsField } from '@/components/FoundUsField';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import { trackLead } from '@/lib/analytics';
+import { adClick, trackLead } from '@/lib/analytics';
 
 const CONTACT_EMAIL = 'support@apexmedlaw.com';
 const CASE_TYPES = ['Personal Injury', 'Medical Malpractice', 'IME', 'Workers Compensation', 'Other'];
@@ -40,6 +40,7 @@ export function DivisionCaseForm({ specialty, slug }: DivisionCaseFormProps) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          adClick: adClick(),
           name: form.name,
           lawFirm: form.lawFirm,
           email: form.email,

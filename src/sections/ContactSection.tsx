@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { trackLead } from '@/lib/analytics';
+import { adClick, trackLead } from '@/lib/analytics';
 import { Button } from '@/components/ui/button';
 import { FoundUsField } from '@/components/FoundUsField';
 import { Input } from '@/components/ui/input';
@@ -74,6 +74,7 @@ export function ContactSection() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          adClick: adClick(),
           name: formData.name,
           lawFirm: formData.lawFirm,
           email: formData.email,

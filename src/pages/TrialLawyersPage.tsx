@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { trackLead } from '@/lib/analytics';
+import { adClick, trackLead } from '@/lib/analytics';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { FoundUsField } from '@/components/FoundUsField';
@@ -144,6 +144,7 @@ export function TrialLawyersPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          adClick: adClick(),
           name: formData.name,
           lawFirm: formData.lawFirm,
           email: formData.email,

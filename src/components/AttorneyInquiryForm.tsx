@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { FoundUsField } from '@/components/FoundUsField';
-import { trackLead } from '@/lib/analytics';
+import { adClick, trackLead } from '@/lib/analytics';
 
 const CONTACT_EMAIL = 'support@apexmedlaw.com';
 
@@ -27,6 +27,7 @@ export function AttorneyInquiryForm({ source }: AttorneyInquiryFormProps) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          adClick: adClick(),
           name: form.name,
           lawFirm: form.lawFirm,
           email: form.email,

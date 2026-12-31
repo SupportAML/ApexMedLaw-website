@@ -27,7 +27,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     name, lawFirm, email, phone,
     caseType, specialty,
     urgentDeadline, deadlineDetails, caseDetails,
-    source, foundUs,
+    source, foundUs, adClick,
   } = req.body;
 
   if (!name || !lawFirm || !email || !caseDetails || !urgentDeadline) {
@@ -40,6 +40,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // older form submissions without a source default to "Website (direct)".
   const sourceDisplay = source || 'Website (direct)';
   const foundUsDisplay = FOUND_US_OPTIONS.includes(foundUs) ? foundUs : 'Not answered';
+
+  // Which ad the visitor clicked, if any. Written by src/lib/analytics.ts.
+  const adClickDisplay = typeof adClick === 'string' ? adClick.replace(/[<>&"']/g, '').slice(0, 800) : '';
 
   const urgentDisplay = urgentDeadline === 'yes'
     ? `⚠️ YES${deadlineDetails ? ` — ${deadlineDetails}` : ''}`
@@ -94,6 +97,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
               <td style="padding: 8px 12px; font-weight: bold; border-bottom: 1px solid #eee;">Source</td>
               <td style="padding: 8px 12px; border-bottom: 1px solid #eee;">${sourceDisplay}</td>
             </tr>
+            ${adClickDisplay ? `<tr>
+              <td style="padding: 8px 12px; font-weight: bold; border-bottom: 1px solid #eee;">Ad Click</td>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #eee;">${adClickDisplay}</td>
+            </tr>` : ''}
             <tr>
               <td style="padding: 8px 12px; font-weight: bold; border-bottom: 1px solid #eee;">How They Found Us</td>
               <td style="padding: 8px 12px; border-bottom: 1px solid #eee;">${foundUsDisplay}</td>
