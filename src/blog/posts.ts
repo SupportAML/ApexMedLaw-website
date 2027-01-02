@@ -10268,6 +10268,70 @@ ApexMedLaw's gastroenterology and critical care experts evaluate SBP cases at th
       },
     ],
   },
+  {
+    slug: 'expert-affidavits-summary-judgment-malpractice',
+    title: 'Expert Affidavits at Summary Judgment: What Attorneys Need to Know',
+    metaDescription: 'A guide for attorneys on drafting medical expert affidavits that survive summary judgment in malpractice cases, and the defects that get them struck or disregarded.',
+    date: '2027-01-02',
+    author: 'AML Editorial',
+    keywords: [
+      'expert affidavit summary judgment',
+      'medical malpractice summary judgment',
+      'Rule 56 expert affidavit',
+      'expert witness affidavit drafting',
+      'summary judgment medical expert',
+      'conclusory affidavit malpractice',
+    ],
+    content: `A medical malpractice case can survive years of discovery, a well-qualified expert, and a defensible theory of liability — and still be dismissed at summary judgment because the expert affidavit submitted in opposition did not do the specific work the rule requires. Attorneys often treat the summary judgment affidavit as a formality: a short declaration that restates the expert's ultimate conclusions and attaches the report. Defense counsel knows this, and a generic or conclusory affidavit is one of the most common targets for a motion to strike before the substantive summary judgment argument is ever reached.
+
+**The affidavit is evidence, not a cover letter.** Under Rule 56(c)(4) and its state-court analogs, an affidavit or declaration used to support or oppose summary judgment must be made on personal knowledge, must set out facts that would be admissible in evidence, and must show that the affiant is competent to testify on the matters stated. A medical expert's affidavit is held to this same standard — it is not exempt simply because the underlying report was already disclosed during expert discovery.
+
+## Why Affidavits Get Struck or Disregarded
+
+The failure pattern is consistent across jurisdictions, and it rarely involves a genuinely unqualified expert. It involves an affidavit that does not connect the expert's conclusion to the record.
+
+- **Conclusory recitation of the legal standard.** An affidavit that says the defendant "deviated from the standard of care and caused the plaintiff's injury" restates the ultimate legal question without showing any medical reasoning. Courts treat this as a legal conclusion dressed as expert testimony, and legal conclusions do not create a fact question for trial.
+- **No statement of what was reviewed.** If the affidavit does not identify the specific records, imaging, depositions, or literature the expert relied on, opposing counsel can argue the opinion lacks foundation — that the expert is testifying from general training rather than from this patient's actual course of treatment.
+- **New opinions introduced for the first time.** An affidavit that expands on, or departs from, the expert's previously disclosed report or deposition testimony invites a sham-affidavit challenge. Several courts will disregard the portions of an affidavit that contradict prior sworn testimony without adequate explanation for the change.
+- **Breach and causation treated as one undifferentiated opinion.** A single sentence asserting that a delay "caused the injury" does not satisfy the causation element if it does not address the counterfactual — what would have happened with timely, appropriate care, and why the outcome would have been meaningfully different.
+- **Unsupported degree of medical certainty.** Many jurisdictions require the expert to state an opinion to a reasonable degree of medical probability or certainty. An affidavit that omits this phrase, or hedges with language like "could have" or "may have," can be read as failing to meet the evidentiary threshold even if the expert's underlying opinion is sound.
+
+## Building an Affidavit That Holds Up
+
+The corrective is not a longer affidavit — it is a more structured one. An affidavit that will actually survive a motion to strike should, at minimum, do the following in a clear, sequential way: establish the expert's qualifications and relevant specialty; state the specific materials reviewed; identify the applicable standard of care in concrete clinical terms, not abstract legal language; describe precisely how the defendant's conduct departed from that standard; and separately explain, step by step, how that departure caused the specific injury at issue, including what a timely or appropriate intervention would have changed.
+
+Where the affidavit is meant to incorporate a previously disclosed expert report, it should say so explicitly and attach the report as an exhibit, rather than asking the court to assume consistency between two documents it has not been asked to compare. This closes the gap that a sham-affidavit argument depends on, and it gives the judge a single, internally consistent record to evaluate rather than two documents the defense can try to pull apart.
+
+**Timing matters as much as content.** An affidavit drafted under deadline pressure, days before a summary judgment response is due, is the one most likely to drift from the expert's earlier testimony or omit a required element. Attorneys who build in time for the expert to review their own prior deposition transcript and report before drafting the affidavit avoid the single most common ground for a motion to strike: apparent inconsistency that was never substantively intended.
+
+## How ApexMedLaw Supports Summary Judgment Practice
+
+ApexMedLaw's physician experts understand that an affidavit is a litigation document with specific evidentiary requirements, not a summary of an opinion already given. Our experts work directly with retaining counsel to ensure that standard-of-care and causation opinions are stated with the specificity, foundation, and internal consistency that withstand a motion to strike — so the case is decided on the medical merits, not on a drafting defect.
+
+*This article is provided for informational purposes only and does not constitute legal advice. Attorneys should consult the applicable rules and case law in their jurisdiction when preparing summary judgment submissions.*`,
+    faqs: [
+      {
+        question: 'What makes an expert affidavit \'conclusory\' and vulnerable to being struck?',
+        answer: 'An affidavit is conclusory when it states an ultimate opinion, such as a breach of the standard of care, without tying it to the specific facts of the case or the medical reasoning that supports it. Courts routinely disregard affidavits that recite legal standards in medical language without showing the analytical steps an expert actually took.',
+      },
+      {
+        question: 'Does an expert affidavit need to restate the full report to survive summary judgment?',
+        answer: 'No, but it needs to be self-contained enough that a judge can evaluate the opinion without cross-referencing other documents. The safest practice is to incorporate the underlying report by reference and attach it, while still stating the key causation and standard-of-care conclusions directly in the affidavit itself.',
+      },
+      {
+        question: 'Can an affidavit submitted to oppose summary judgment introduce a new opinion not in the expert\'s report?',
+        answer: 'Generally not without risk. Many jurisdictions treat a new or materially expanded opinion offered for the first time in a summary judgment affidavit as improper, particularly if it contradicts or is inconsistent with prior deposition testimony or the disclosed report.',
+      },
+      {
+        question: 'How much personal knowledge must the affidavit establish?',
+        answer: 'The affidavit should affirmatively state that the expert reviewed the specific records, depositions, and materials relied upon, and that the opinions are based on that review combined with the expert\'s training and experience. Affidavits that are silent on what was actually reviewed invite a foundation challenge.',
+      },
+      {
+        question: 'Should the affidavit address causation and standard of care separately?',
+        answer: 'Yes. Courts analyze breach and causation as distinct elements, and an affidavit that blends them into a single undifferentiated opinion makes it easier for the defense to argue that one element was never actually addressed with the required specificity.',
+      },
+    ],
+  },
 ];
 
 /**
